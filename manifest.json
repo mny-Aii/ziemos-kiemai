@@ -2152,6 +2152,141 @@
       "sha256": "4e28ead2dc797eed0f9164d5cd35bfd21797c25785c85dbf33e1159c3d0a8923"
     },
     {
+      "path": "Textures/Coping/T_Coping_Zinc_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 21408343,
+      "sha256": "bd059cb286b053b946f1c2f6ef35063ddfbcd89c18729d311ee6c1100b452287"
+    },
+    {
+      "path": "Textures/Coping/T_Coping_Zinc_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 16894032,
+      "sha256": "f77cd77298f2b00669a700053ec74901f194b1109177ff2c57009f815102ed1e"
+    },
+    {
+      "path": "Textures/Coping/T_Coping_Zinc_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 21757936,
+      "sha256": "2bed0ac01dee733c31e224e2d6ced9d8af5c81eaa78623e3803c60b0ba19243d"
+    },
+    {
+      "path": "Textures/Coping/T_Coping_Zinc_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 21792500,
+      "sha256": "c551f536db45dd85d7909b93f903766dd921f4708993eab46dab0032b34f3588"
+    },
+    {
+      "path": "Textures/Coping/T_Coping_Zinc_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 20121794,
+      "sha256": "9a584c4f26933f5f34986e1e158ae8eb0d747301d8109a8d4c695f9c7600a95e"
+    },
+    {
+      "path": "Textures/Exterior/T_Exterior_Panel_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 21711573,
+      "sha256": "95e8439cadbd05c00c79076d345061d89f9014eb7e469dfc90faeb59ef801222"
+    },
+    {
+      "path": "Textures/Exterior/T_Exterior_Panel_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 10992989,
+      "sha256": "1d4ff6d058691d18218ff0c2140fac6979b501f96b800c20319669eddd0e0a70"
+    },
+    {
+      "path": "Textures/Exterior/T_Exterior_Panel_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 27858011,
+      "sha256": "7b24b39086cd4a8c552e2d05683ffafc85b6d30b68ecf754361f2b87d71a54eb"
+    },
+    {
+      "path": "Textures/Exterior/T_Exterior_Panel_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 31904124,
+      "sha256": "16f29bece1a89baaf981b074ae427ad78ea6564a09250691606cc5ba2d0e1872"
+    },
+    {
+      "path": "Textures/Exterior/T_Exterior_Panel_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 20921555,
+      "sha256": "dad15d94063b6974fdc940d1f90a3d942aaeff8b1d6c844faaaf9d5585cec102"
+    },
+    {
+      "path": "Textures/Exterior/T_Exterior_Plinth_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 25888279,
+      "sha256": "bb4cc088fb04f788ffb3108d6d6320a1dd307f3818167690c0fc0fb8957f9105"
+    },
+    {
+      "path": "Textures/Exterior/T_Exterior_Plinth_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 21279997,
+      "sha256": "42c369e85ef833c44044b833a2557cd9915711a62c9d517e7466af14b3e96e5c"
+    },
+    {
+      "path": "Textures/Exterior/T_Exterior_Plinth_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 27575307,
+      "sha256": "7cd87d31b512cb1b1dc25559784a0f7f309a1b5482da233b32940910ae4123ea"
+    },
+    {
+      "path": "Textures/Exterior/T_Exterior_Plinth_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 35741162,
+      "sha256": "a5e6e413c8207295115809d2c1a2970d1cdf0d6d8092df61e043683d4312c344"
+    },
+    {
+      "path": "Textures/Exterior/T_Exterior_Plinth_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 21813701,
+      "sha256": "1f53b74f077f573ed7c61d6651c2322af816aae80508634783f0684823480cba"
+    },
+    {
       "path": "Textures/Facade/T_Facade_Salmon_BC.png",
       "width": 1254,
       "height": 1254,
@@ -2195,6 +2330,51 @@
       "format": "linear data 8bit",
       "bytes": 1793725,
       "sha256": "c246a00d191221eb354cccd73978c7cd763f31c72f3f0e4ca2f96507afcd887e"
+    },
+    {
+      "path": "Textures/Fittings/T_Fittings_Steel_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 15918655,
+      "sha256": "b5d805ced9120b8942f0b5eea9a175ebab82f8c81d0fed254e95dcb4b667d8de"
+    },
+    {
+      "path": "Textures/Fittings/T_Fittings_Steel_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 7109300,
+      "sha256": "6649542a1b6553acbf0e3c337b58727107471216038ccd5e813fb6dc454b5d2d"
+    },
+    {
+      "path": "Textures/Fittings/T_Fittings_Steel_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 9385387,
+      "sha256": "7162b8779639532ab8425621c6d9cdb79f60979271302f2670355651688759c2"
+    },
+    {
+      "path": "Textures/Fittings/T_Fittings_Steel_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 8741429,
+      "sha256": "53de93c191f3d877f4c45499a3cefc47f517af53b69036b400abb438df8ab05f"
+    },
+    {
+      "path": "Textures/Fittings/T_Fittings_Steel_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 13162844,
+      "sha256": "40546cca20cad91bd9ee19d0732c679c6ae1038b12e52e3ef5d722651328827d"
     },
     {
       "path": "Textures/Flecks/T_Flecks_BeadArc_FX.png",
@@ -3124,6 +3304,141 @@
       "sha256": "7b8c883f6ab75045dcb3d76c06146aa970b2897c8806b8cec7863c18ab4e54dd"
     },
     {
+      "path": "Textures/Frames/T_Frames_Timber_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 10240834,
+      "sha256": "53cf64abce1c38e1d02c20095af91ea25e9e0a5421a90dc61fb81099a52cd8dc"
+    },
+    {
+      "path": "Textures/Frames/T_Frames_Timber_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 567174,
+      "sha256": "43d14a448ef59906511f527a50bd422d8fe0473aa8c0dbf1e54b3a0fb88324d3"
+    },
+    {
+      "path": "Textures/Frames/T_Frames_Timber_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 6377266,
+      "sha256": "25983ae069b94b3800d116f5c9b0e9b03bea4f6bb17e1d85d33085015013368a"
+    },
+    {
+      "path": "Textures/Frames/T_Frames_Timber_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 5004890,
+      "sha256": "340e624fa697cf7c26b03805d665154cdb15126dd143a2da9d18ff3d4f6b2fbf"
+    },
+    {
+      "path": "Textures/Frames/T_Frames_Timber_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 4584914,
+      "sha256": "51c7efa7bad2762058f47d688dc0eeec24a96dda4474593630720c495e89c05c"
+    },
+    {
+      "path": "Textures/Front/T_Front_Courtyard_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 9521791,
+      "sha256": "fe18ae7fca085ebc6c71a8a5e3fcdfbc65e4e9cd7725d341ae099406be78e946"
+    },
+    {
+      "path": "Textures/Front/T_Front_Courtyard_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 60312,
+      "sha256": "352dbe0a690fa06c2cc240d04d6cff7654e86bc213bdea6bb7c113e83995deb0"
+    },
+    {
+      "path": "Textures/Front/T_Front_Courtyard_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 13723777,
+      "sha256": "60661473b52f761fdd8d744e871daa54f18b75114bff46f6d4f4ec0618912634"
+    },
+    {
+      "path": "Textures/Front/T_Front_Courtyard_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 11287083,
+      "sha256": "eb848042fe35df8b5cdccfe694cbf5b90d37cadd275a400d403e6bec69068e28"
+    },
+    {
+      "path": "Textures/Front/T_Front_Courtyard_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 22421555,
+      "sha256": "7dc8fbc36f2843ed0423d1f6e1ae78f0050eede867e3acab252d1b3877bcb7d7"
+    },
+    {
+      "path": "Textures/Front/T_Front_Weathered_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 10075885,
+      "sha256": "57d891fc0feb5adba95aa132216324cee3fa39f32a2fb2fffff8840de79e6f3b"
+    },
+    {
+      "path": "Textures/Front/T_Front_Weathered_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 60312,
+      "sha256": "352dbe0a690fa06c2cc240d04d6cff7654e86bc213bdea6bb7c113e83995deb0"
+    },
+    {
+      "path": "Textures/Front/T_Front_Weathered_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 13718556,
+      "sha256": "2e77575b8b7e18560d442f5a3cd00ac631789a6881c59250770ecde70ec05525"
+    },
+    {
+      "path": "Textures/Front/T_Front_Weathered_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 11303335,
+      "sha256": "c6b9725f3107935479410f34b8c1202777cbd76aa25a13c508900ca6d9d87711"
+    },
+    {
+      "path": "Textures/Front/T_Front_Weathered_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 22521077,
+      "sha256": "7a983a910644887d9115ecf9b6f4101e2410ce6e077fe3f82b30a629b4b2f265"
+    },
+    {
       "path": "Textures/Garages/T_Brick_Apricot_BC.png",
       "width": 2048,
       "height": 2048,
@@ -3482,6 +3797,330 @@
       "format": "linear data 8bit",
       "bytes": 3151213,
       "sha256": "d2a12088c28765640e041ae01fa143db20073f18a041bf4b84b6a08364118ae7"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Clay_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 20053156,
+      "sha256": "44f207753ca702896909448b2d2e76f1ec0a9193d92b719d30023618d50b93d3"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Clay_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 13030067,
+      "sha256": "9170790254f35c30a3d65ec77ed06fcea9ad8130101fea1a7df74efe1a03689f"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Clay_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 23440816,
+      "sha256": "cab0f7dd5eb1c43c29d4688332ffdcdb4bfc6d46904b869aad39745cf7a390a3"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Clay_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 26099472,
+      "sha256": "1cec32c8e50d4c6862fc4f593aad455a82615886c20b551ca3068d2a3ffdcecc"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Clay_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 20846439,
+      "sha256": "6edcecbc6b262b8db00f850591de5ea232425306005a22a61de8a838c2d13696"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Clay_Parts_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 289516,
+      "sha256": "850fe2505fbcb3c47db7a172caf9efff8753ad3c8ed11cfcc9645076edef602e"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Denim_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 20424836,
+      "sha256": "9c0591681103ffec9ec3751352dcfff0928ed6f9c2b316c53480feba333f4e2e"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Denim_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 3546754,
+      "sha256": "77247ab50064f8d8cfaa7e1e3b5397ec76b007adb84b7ecfcd11eb9c91ca0e7c"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Denim_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 22553315,
+      "sha256": "d39abd5379453dbe8c982841f84b90eb54ae2bb561988349262603e85c14bd7b"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Denim_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 23058204,
+      "sha256": "8fec8707baa6f72aee60493da7cad51faa86a264edf66847ab16b62426c35ba2"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Denim_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 19691126,
+      "sha256": "df9892f6b2d5d7c979b557de11eff3d67fb3a54cd55e7f4268790005b3e4c1a2"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Denim_Parts_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 235974,
+      "sha256": "489eb631539d4cd7e12bd7772db0a131d42a683db6a9825c5f78afffdea13216"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Oxide_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 21205186,
+      "sha256": "bccd17ba80c09e6e8555aa488c822cb357226bcef8d0047d3a5436dda74e8eb4"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Oxide_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 9682578,
+      "sha256": "42389e597fa2310350f1664db8a82c729df4e5de87f2c0171b3e6c755e2df8c5"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Oxide_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 23555775,
+      "sha256": "37b97cd534c99cbcede5460bf2a3ae7b8e7aac1c193c45bbb01e539c48345d5e"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Oxide_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 26402289,
+      "sha256": "2ce2bdc8b275106253175103212ee6309c81ffca254e41b93d2493be697512e2"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Oxide_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 20516711,
+      "sha256": "130dd7ee44c8ada4fc7df8164b8b9f7b557c095107fddd6e7b9e696341a0f669"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Oxide_Parts_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 303336,
+      "sha256": "d099732b519f30a9729f3fbb602c275b3bad241546325f608ef1a5f91f1fc910"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Pine_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 17761333,
+      "sha256": "6916617996ecc16d09ca550eb58d69c58921bb8bef5df55124813c0490430724"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Pine_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 4025578,
+      "sha256": "568d1f1b2a6f94c8c2864ff82ad232fa79e56a88c607f4991c487c2af44b70c2"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Pine_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 22629611,
+      "sha256": "376f9a1cf372772ed33e0b618b3852de9ab4b29453f917300263d6ba787c0ff9"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Pine_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 23227967,
+      "sha256": "5d815c687c149b5435507235192fd0405c2724b3e0b31f9780c30cb5f93a262c"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Pine_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 19263736,
+      "sha256": "4ac0a05364e4753dc33d2c2bf79e0828730ba17af1620c81df690a05c111752f"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Pine_Parts_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 237412,
+      "sha256": "c0393130d4d5866c4511dfc624ee9fcd56f10ef8d26f40af04c3a00bc29918cd"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Sage_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 19836841,
+      "sha256": "3407f01111265174e865d6d19ae74c3e496086f56255fa76fb8581dae24ef45a"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Sage_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 3635040,
+      "sha256": "95eab4dbe2c2a01ad6f1dde07d5758d26692b4e14cd72037905404440c51d242"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Sage_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 22726109,
+      "sha256": "6b697d7b75e1aba0557bcc74c72e2e87aec7217ec27421d54e3a248251cdb499"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Sage_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 23744517,
+      "sha256": "56f754d4d567d1e0da419da7b9e4a5d63576203c6ea86bc68313d54bdcd887d1"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Sage_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 19293642,
+      "sha256": "20dd7efa5879631e66aa834c27941b02151fc754c5eb51bfa72111cdb530e7f7"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Sage_Parts_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 277279,
+      "sha256": "b12f30dfc52de3f25f97ca23eaa794262b6e19fed72ed6a5d66946cba84668f8"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Slate_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 19953041,
+      "sha256": "58c2e2cfe98d46f61a191f28ce605dfdc28c737d3cfdb13138a1fc049e792ac4"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Slate_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 11171639,
+      "sha256": "507c4a7557ffea3024996213a5d2684d0d27bb883933af234c99e9a9caffe06a"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Slate_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 22661351,
+      "sha256": "bd13b98a8a55a37b7aa571ed548179820d091d8616a7e2839b508aae69a64a3e"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Slate_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 23382790,
+      "sha256": "5ada7f6cdb3031e8f3919504aef1d6e27d9422459180f4dc85d973d70c23b46d"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Slate_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 23478508,
+      "sha256": "8057eb0579d9d72acdcd95ccdfd48b2cd69738bea7db7e777c91ea3a082b46f6"
+    },
+    {
+      "path": "Textures/Gates/T_Gates_Slate_Parts_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 237784,
+      "sha256": "871be942b829ea1a349fb7568c3568c968dc207b188b7480357ca9b0188c1ace"
     },
     {
       "path": "Textures/Ground/Asphalt_Dry_BC.png",
@@ -4204,6 +4843,96 @@
       "sha256": "b3f388ad796617f4418652e133d340c0a46e03851f2826feda27d09772a8a014"
     },
     {
+      "path": "Textures/Parapet/T_Parapet_Edges_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 13097968,
+      "sha256": "de738214f85211874fa05de5e525d4e638503bf74e18b6a57120103e229d5a50"
+    },
+    {
+      "path": "Textures/Parapet/T_Parapet_Edges_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 7438016,
+      "sha256": "4c1e72e7665f8714ec406bec9f6604c856b6df56bd1a411f55d89c38b28a9ba6"
+    },
+    {
+      "path": "Textures/Parapet/T_Parapet_Edges_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 9610900,
+      "sha256": "621f7e6144eae78e1a06a22f9b70c7be2aaa34e15c5bd625a79da90a0265efa7"
+    },
+    {
+      "path": "Textures/Parapet/T_Parapet_Edges_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 9364832,
+      "sha256": "d3067f28f6687dcd5e4e56066009809c9906d38a6784371af7550c52f1c7c652"
+    },
+    {
+      "path": "Textures/Parapet/T_Parapet_Edges_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 11293942,
+      "sha256": "072f655b32a97739f4e660b66ca46071b07297da20ab432f3b95c9e01f78a232"
+    },
+    {
+      "path": "Textures/Parapet/T_Parapet_Painted_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 20362678,
+      "sha256": "a6e016b32c5e749aace584c26b6ec3ff4a26776047400c6b09f0670d020bee53"
+    },
+    {
+      "path": "Textures/Parapet/T_Parapet_Painted_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 10925632,
+      "sha256": "f99cbe2a6e352d4417ecfac7b84f0b6808d63a40740fa22ad74fd15604cc4a11"
+    },
+    {
+      "path": "Textures/Parapet/T_Parapet_Painted_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 17346752,
+      "sha256": "5b0d71bc07080fd27f3fcfa507e737a312fa08b603314acf36ac2ba8482150d2"
+    },
+    {
+      "path": "Textures/Parapet/T_Parapet_Painted_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 13010694,
+      "sha256": "5f9624f4bd88bab856d2e5e658775411eb758fb8ca78bd7af12ec5c0c2b90f86"
+    },
+    {
+      "path": "Textures/Parapet/T_Parapet_Painted_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 19552696,
+      "sha256": "cd5c014dcfd98c3796ef07883785f4f288e25fc998ef1c178f8de0f8343a3b04"
+    },
+    {
       "path": "Textures/Particles/Drop_BC.png",
       "width": 512,
       "height": 512,
@@ -4555,6 +5284,96 @@
       "sha256": "f57920ac164692551e0edb02609348bd67f5009038e1032507db69dc235b6d07"
     },
     {
+      "path": "Textures/Roof/T_Roof_Felt_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 24407510,
+      "sha256": "15e1609b18dcc15836817dce40cffbbca2d0ac121b327f7f7c1889ca60930e9b"
+    },
+    {
+      "path": "Textures/Roof/T_Roof_Felt_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 17058787,
+      "sha256": "968b2ce888c944b1157f422ca5853bea65d4d3bdaadf12a9fd353f81d196946d"
+    },
+    {
+      "path": "Textures/Roof/T_Roof_Felt_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 26440977,
+      "sha256": "fa44992f6e919289887bcd39d937e77e9e2410d3982ff9b13bcf8ced1c825f24"
+    },
+    {
+      "path": "Textures/Roof/T_Roof_Felt_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 31856674,
+      "sha256": "2ab386094aae3f0dd8fa6ac0c2c8b2343c617f6bab30bd51dd58de0d3645e3d7"
+    },
+    {
+      "path": "Textures/Roof/T_Roof_Felt_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 25556745,
+      "sha256": "c00b582916c6b12680a04d95752120e312b193bdc0bbc71df524b2971c5274c9"
+    },
+    {
+      "path": "Textures/Roof/T_Roof_Patched_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 24791652,
+      "sha256": "e406ac055bced93585cdc57961e33be0961fe845ca710f108ed1f8c9442c5d8b"
+    },
+    {
+      "path": "Textures/Roof/T_Roof_Patched_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 18816295,
+      "sha256": "8028e3df45fccbe987f9eb6c9d4b4fa1e18152f519e54dcb99bb7b25b6bc410b"
+    },
+    {
+      "path": "Textures/Roof/T_Roof_Patched_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 26428297,
+      "sha256": "bcbda7bbdb70c83de2d722de73bf5d5d3668de41cd5a8418e61b8ab1ebbbc18a"
+    },
+    {
+      "path": "Textures/Roof/T_Roof_Patched_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 31885454,
+      "sha256": "41ba1b5e9d24477451faa1ef80ec895a02ccf54fde885e3e5630905594d43258"
+    },
+    {
+      "path": "Textures/Roof/T_Roof_Patched_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 25362469,
+      "sha256": "64b8a61db864796079d6e9ce8534caecb9936c3f095eb692a05db2e214fb12a8"
+    },
+    {
       "path": "Textures/Rubber/Rubber_Block_BC.png",
       "width": 1024,
       "height": 4096,
@@ -4643,6 +5462,96 @@
       "format": "linear data 8bit",
       "bytes": 5129888,
       "sha256": "f4e17cfbcd4e3a9779f7053fc8f5fe1a2b44f5f502f3fbfd63d6069e9cd8e44d"
+    },
+    {
+      "path": "Textures/Sheet/T_Sheet_Enamel_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 14950333,
+      "sha256": "c0af2d38b06e582df8dbc7370716ae2929f69a9f9477fe8345d286fb6b49d3e4"
+    },
+    {
+      "path": "Textures/Sheet/T_Sheet_Enamel_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 1178780,
+      "sha256": "3799a5a48643e68c772184a22e713d40fdc84b72e3a8b6f6f15c812e0906910c"
+    },
+    {
+      "path": "Textures/Sheet/T_Sheet_Enamel_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 25134180,
+      "sha256": "556762b95a0c65fec3d4aeb56f2a2c2f817af07ee86ede7525d126d93e9952ee"
+    },
+    {
+      "path": "Textures/Sheet/T_Sheet_Enamel_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 15627912,
+      "sha256": "320b95600960a1dcb7746b03966a7c2273adcb69da32cd5bac29d926789ac70b"
+    },
+    {
+      "path": "Textures/Sheet/T_Sheet_Enamel_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 17958333,
+      "sha256": "f767b88c2ff2a0b8b49714e3ff1ea72c512c4844aaa158ce9dceef757c609818"
+    },
+    {
+      "path": "Textures/Sheet/T_Sheet_Flaked_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 28489851,
+      "sha256": "4dc8012364e5ffacced187877461803fee63521b56e3f057b940b6f7da8e0e27"
+    },
+    {
+      "path": "Textures/Sheet/T_Sheet_Flaked_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 8720717,
+      "sha256": "8df7b6033c2ede824312f45d43bc758858d5edf8d1d2db602bca076cc05f9a13"
+    },
+    {
+      "path": "Textures/Sheet/T_Sheet_Flaked_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 27318290,
+      "sha256": "353ab64c80a78aef706618e591957981aea6bfec34054de269a6f04fc4cc9086"
+    },
+    {
+      "path": "Textures/Sheet/T_Sheet_Flaked_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 30686858,
+      "sha256": "f1e50cd13971eb6babd08b43fdbb5d48c9dfb6ef8feb5161063deb10a59de3a6"
+    },
+    {
+      "path": "Textures/Sheet/T_Sheet_Flaked_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 24615006,
+      "sha256": "ee1f1e9a2f90f716ac9baa528d41fb35f340c79836983642ab700c4451264a1d"
     },
     {
       "path": "Textures/Spray/T_Spray_Clay_FX.png",

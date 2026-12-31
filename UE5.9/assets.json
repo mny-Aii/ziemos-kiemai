@@ -10,6 +10,16 @@
     "bytes": 14854
   },
   {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_Front.uasset",
+    "sha256": "bad6ced7ffb0218812bd29f90615391e4d08b65944ff20dd529165f5b01283d2",
+    "bytes": 17479
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_Gates.uasset",
+    "sha256": "d41f0585fd36ee4b00626b255eaa8c54b7341799685b18236e21728e5316968f",
+    "bytes": 24023
+  },
+  {
     "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_Glass.uasset",
     "sha256": "1aa95b3d806f2ff801622609f3673b6b1816354192580da04395e573cd8de0f1",
     "bytes": 13318
@@ -48,6 +58,11 @@
     "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_Rim.uasset",
     "sha256": "593b13a25bb6fc162b1b635e9255084d4198efe6e58f1d21ed86905d20f4b30a",
     "bytes": 11381
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_Roof.uasset",
+    "sha256": "1c557021e4ebf5e1e95a402b53dba9fab1648b65321792cbfdce5227abea6fdd",
+    "bytes": 24594
   },
   {
     "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_SlushFan.uasset",
@@ -260,6 +275,46 @@
     "bytes": 1947515
   },
   {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Front/T_Front_Courtyard_BC.uasset",
+    "sha256": "0897df15390e9c92b6ae18b48223acad7cc49c8d8ed5451d0e72bc3545ba8728",
+    "bytes": 7793573
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Front/T_Front_Courtyard_FX.uasset",
+    "sha256": "2650c21fd6c7a2488803f681386ab69ed8e59ae6b659b7979c7a161bb2c303a1",
+    "bytes": 32388
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Front/T_Front_Courtyard_N.uasset",
+    "sha256": "ffecb777695172336cbc4bd79edb56960b4d03abfd36baec102bdd758fbcb737",
+    "bytes": 11887042
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Front/T_Front_Courtyard_ORM.uasset",
+    "sha256": "4bee734f241c32e03ab2483cbb1f4a6c9efcad4e1ff23af2162bbd1abc8ee3e4",
+    "bytes": 21049090
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Gates/T_Gates_Pine_BC.uasset",
+    "sha256": "e89e7f2fd155fb44ebb9f7c32fd863abc8a794086cbdcc519327c8f5d90bc392",
+    "bytes": 18202041
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Gates/T_Gates_Pine_FX.uasset",
+    "sha256": "34eb9c1f3cea16f7b97ce37701e47dba8faa6d115b60d26ca4975d7fbf4509b1",
+    "bytes": 3592937
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Gates/T_Gates_Pine_N.uasset",
+    "sha256": "8f50ab4450b0dc5ccffece62128bfed131d8e75a4eaeef643d7c95af33ce5fca",
+    "bytes": 23162492
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Gates/T_Gates_Pine_ORM.uasset",
+    "sha256": "63807b7c971cfb55bdf392b753961fd0ba6cf77741baf8a6c88b600bf89d0d91",
+    "bytes": 17698708
+  },
+  {
     "path": "UE5.9/Content/ZiemosKiemai/Textures/Jets/T_Jet_Clay_FX.uasset",
     "sha256": "6295e2cda86b5ab26b9b9b7c1881d8d3eee520e71107bf490b0eb09f8f114eaf",
     "bytes": 1524596
@@ -323,6 +378,26 @@
     "path": "UE5.9/Content/ZiemosKiemai/Textures/Particles/Snow_ORM.uasset",
     "sha256": "6b762c43ce82973d2c986123179770acfb844f224a8b48cae64f015c35c01904",
     "bytes": 268465
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Roof/T_Roof_Felt_BC.uasset",
+    "sha256": "72de2f1b19767cbb02eace17150d0eef31c7f7a0e0f593b45aae4a73109053b3",
+    "bytes": 22357607
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Roof/T_Roof_Felt_FX.uasset",
+    "sha256": "3ed7d7ecfed93edada126373f5c5ef5b6f24a7ca847c1a28cb3812daab2807f2",
+    "bytes": 16794899
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Roof/T_Roof_Felt_N.uasset",
+    "sha256": "0afdab904eddeef15a5a20c23552f8d562785934a5b242df6a40ede42b7654ab",
+    "bytes": 36210813
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Roof/T_Roof_Felt_ORM.uasset",
+    "sha256": "4ef4c0fe6ca604c18f9fd7ad0206d91353ee6d975162e345a222427a248287b3",
+    "bytes": 24928108
   },
   {
     "path": "UE5.9/Content/ZiemosKiemai/Textures/Rubber/Rubber_V_BC.uasset",
