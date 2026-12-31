@@ -2,7 +2,7 @@
 
 [08_E34](../Concepts/08_E34.png) rodo automobilį iš galo, trijų ketvirčių kampu. Pirmiausia sulygink tamsiai mėlyną kėbulo spalvą, šviesią dangaus juostą ant sparno, raudonus žibintus su gintaro spalvos viršumi ir sidabrinius ratlankius. Tada pridėk kelis ryškesnius lašus ant stogo, smulkius lietaus takelius ant stiklų ir ochros purslus palei slenksčius. Šiltas garažo šviestuvo atspindys turi judėti keičiantis stebėjimo kampui. Išlaikyk žaidimo siluetą, plonus kontūrus ir dviejų ar trijų tonų šešėlius.
 
-**Šis aprašas skirtas tik išvaizdai.** Naudok atskirus medžiagų variantus. Palik originalius tinklelius, jų atramos taškus, medžiagų lizdus ir esamus parametrų pavadinimus. Nekeisk „Blueprint“ grafų, kodo, valdymo, fizikos, ratų sukibimo ar apšvietimo įjungimo logikos.
+**Šis aprašas skirtas tik išvaizdai.** Naudok atskirus medžiagų variantus. Palik originalius tinklelius, jų atramos taškus, medžiagų lizdus ir esamus parametrų pavadinimus. Išlaikyk valdymą, automobilio fiziką, ratų sukibimą ir apšvietimo įjungimo logiką. Trūkstamus ratų kontaktus ir vaizdo efektų ryšius įgyvendink pagal [integracijos užduotį](../CLAUDE_CODE.md).
 
 ## Patikrinti projekto ištekliai
 

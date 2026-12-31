@@ -17,7 +17,7 @@
 
 **Vienam patvirtintam įvykiui skirk vieną vaizdo efektą.** Jei tas pats kontaktas matomas abiejuose veikėjų failuose, rinkis jau aktyvų efekto šaltinį. Kai kontakto nėra, raudonų lašų nerodyk. Kai esamas įvykis žymi bloką, palik „Action“ potėpį, dulkes arba trumpą blyksnį. Raudoną sluoksnį rodyk tik gavęs aiškų esamos sistemos patvirtinimą, kad šiam įvykiui jis numatytas.
 
-Apsiribok medžiagų ir vaizdo efektų variantais. Išlaikyk „Blueprint“ grafus, kodą, žaidimo taisykles, animacijų laiką, kamerą, garsą ir laiko mastelį. Jei nėra patvirtinto kontakto duomenų ar tinkamo paviršiaus įvykio, papildomą variantą peržiūrėk atskiroje efektų peržiūroje. Failų analizė nepatvirtino jau veikiančios ilgalaikių dėmių sistemos.
+Išlaikyk žaidimo taisykles, animacijų įvykių laiką, kamerą, garsą ir laiko mastelį. Jei nėra patvirtinto kontakto pranešimo, pagal [integracijos užduotį](../CLAUDE_CODE.md) pridėk ryšį prie esamo žaidimo rezultato. Jei trūksta dėmių saugojimo sistemos, sukurk ją ir patikrink grįžus į įvykio vietą.
 
 ## Paviršiaus žemėlapiai
 

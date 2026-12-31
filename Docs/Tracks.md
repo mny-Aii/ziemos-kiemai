@@ -25,7 +25,7 @@ Kataloge `Textures/Tracks` yra 19 rinkinių po keturis 1024 × 2048 px žemėlap
 
 ## Kaip kloti
 
-1. U pririšk prie juostos kraštų nuo 0 iki 1 (`Clamp`). V skaičiuok iš nuvažiuoto atstumo metrais, padalyto iš 1,12 (`Wrap`). Interpoliuok nepertraukiamą V. Perėjimo 0,99 → 1,01 neišskaidyk į 0,99 → 0,01.
+1. U pririšk prie juostos kraštų nuo 0 iki 1 (`Clamp`). V kartok (`Wrap`) pagal [rato kampą ir bendrą periodą](Rubber.md). Nominali reikšmė 1,12 m. Riedant be praslydimo fazės pokytis lygus pasirašytam keliui, padalytam iš faktinio periodo. Interpoliuok nepertraukiamą V. Perėjimo 0,99 → 1,01 neišskaidyk į 0,99 → 0,01.
 2. V formos ir blokinį protektorių rinkis pagal padangą. Išvažiuojant iš purvo laikyk tą pačią V fazę ant kitos dangos. Ties dangos riba padalyk segmentą.
 3. Pirmiausia maišyk grunto ir provėžos žemėlapius. Ant suspausto sniego papildomai uždėk `Transfer_Snow*` pagal padangos užterštumą ir tekstūros A. Ant asfalto tepk `Transfer_Asphalt*`, o švariai padangai leisk palikti gumą tik esant praslydimui. Nusėdusio purvo aukštį pridėk virš įspausto paviršiaus.
 4. Slydimo žemėlapiuose stipresnė briauna yra +U pusėje. Priešingai krypčiai imk `1 - U` ir invertuok **iškoduotą** normalės X. Apversk tik slydimo sluoksnį.

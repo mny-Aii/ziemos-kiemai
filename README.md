@@ -6,7 +6,7 @@
 
 ![Lietus ant mėlyno E34, molis ir plona vandens vėduoklė](Concepts/08_E34.png)
 
-Atskira grafikos biblioteka pagal žaidimo vaizdus ir veikėjų portretus. **Aplanke „Textures“ yra 761 failas, įskaitant 157 suderintus PBR rinkinius.** Pridėta 20 „Unreal“ medžiagų grafų, 20 dalelių modelių, 11 koncepcinių kadrų ir atskiras veikėjų rinkinys. Žaidimo kodas ir jo „Blueprint“ logika nepakeisti. Pėdsakų, purslų ir apšvietimo elgsena aprašyta užduotyje.
+Atskira grafikos biblioteka pagal žaidimo vaizdus ir veikėjų portretus. **Aplanke „Textures“ yra 761 failas, įskaitant 157 suderintus PBR rinkinius.** Pridėta 20 „Unreal“ medžiagų grafų, 20 dalelių modelių, 11 koncepcinių kadrų ir atskiras veikėjų rinkinys. Žaidimo kodas ir jo „Blueprint“ logika nepakeisti. Atnaujinta [integracijos užduotis](CLAUDE_CODE.md) apima trūkstamų fizikos ryšių kūrimą, veikėjų mimiką, kūno animacijas ir patikrą žaidžiamoje projekto kopijoje. Šioje bibliotekoje pateikti modeliai dar yra statiniai.
 
 ## Perduoti kūrėjui
 
