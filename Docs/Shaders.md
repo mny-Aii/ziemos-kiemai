@@ -1,6 +1,6 @@
-# 17 „Unreal Engine 5.9“ medžiagų grafų
+# 20 „Unreal Engine 5.9“ medžiagų grafų
 
-[UE5.9/Content/ZiemosKiemai](../UE5.9/Content/ZiemosKiemai) yra atskiras redaktoriaus turinys. Aplanke `Materials` yra 17 redaguojamų paviršiaus medžiagų. Aplanke `Textures` yra 52 jų naudojamos tekstūros UE formatu. Šių 52 tekstūrų šaltiniai jau įtraukti į 657 tekstūrų biblioteką. [UE failų kontrolinės sumos](../UE5.9/assets.json).
+[UE5.9/Content/ZiemosKiemai](../UE5.9/Content/ZiemosKiemai) yra atskiras redaktoriaus turinys. Aplanke `Materials` yra 20 redaguojamų paviršiaus medžiagų. Aplanke `Textures` yra 64 jų naudojamos tekstūros UE formatu. Šių 64 tekstūrų šaltiniai jau įtraukti į 761 tekstūros biblioteką. [UE failų kontrolinės sumos](../UE5.9/assets.json).
 
 ## Perkėlimas
 
@@ -13,6 +13,18 @@
 ## Garažų mūras
 
 `M_ZK_Masonry` turi keturis tekstūrų parametrus ir atskirus keramikos, skiedinio, apnašų bei drėgmės valdiklius. Numatytasis variantas `Salmon` skirtas nedideliam sienos fragmentui. [Du kartojami 4K variantai](Facade.md) naudoja tą patį grafą. Naudok `Baltic` arba `Reclaimed` spalvą, normalę, ORM ir FX kartu. Aukščio žemėlapis pridedamas kaip atskiras šaltinis.
+
+## Vartai, stogai ir daugiabučiai
+
+Trijų grafų pradinis `Tile` yra 1, `Relief` – 0,87. Kiekvienam variantui kartu keisk jo BC, N, ORM ir FX. 16 bitų aukštį gali prijungti papildomai.
+
+| Grafas | Pradinis variantas | Naudojimas |
+|---|---|---|
+| `M_ZK_Gates` | `Pine` | Visos angos vaizdas su dviem varčiomis. Pagal [esamas UV0](GarageUV.md) apskaičiuok vietines vartų koordinates. `PaintTint`, `RustTint` ir `FittingsTint` valdo atskirus atspalvius. Sausam orui nustatyk `Rain = 0`. [Visi šeši variantai](Gates.md) |
+| `M_ZK_Roof` | `Felt` | Vienas pakartojimas dengia 3,60 m. `Puddles` pradžia 0,75, `Snow` – 0. `SmoothWater` sušvelnina balų normalę. `TarTint` keičia mastikos atspalvį. [Dangos ir kaukės](Roof.md) |
+| `M_ZK_Front` | `Courtyard` | Atskira fasado peržiūra su „Masked“ iškirpimu. Keisk `WallTint`, `FrameTint`, `BalconyTint` ir `Dryness`. [Abiejų variantų peržiūra](../Preview/Front.jpg) |
+
+**Neskirk `M_ZK_Front` tiesiogiai daugiabučiui.** Peržiūros grafas iškerpa stiklą formule `BC.a × (1 − FX.b)`. Žaidime šį svorį naudok tik išorės sluoksniui maišyti esamos medžiagos kopijoje. Išsaugok originalų stiklą, patalpas ir langų apšvietimą pagal [fasado UV0 ir langų apsaugos aprašą](FacadeUV.md).
 
 ## Kėbulas ir optika
 
@@ -52,4 +64,4 @@ Didesnėms čiurkšlėms pirmiausia patikrink UV kryptį. Parametrus keisk per g
 
 ## Patikros ribos
 
-UE 5.9 redaktoriuje patikrinome 17 grafų, 347 mazgus, 65 tekstūrų parametrų nuorodas ir 92 sujungtus medžiagų išvadus. Grafus atidarėme atskirame projekte su 52 jiems reikalingomis tekstūromis. Naudotas „NullRHI“. Kompiuteryje nebuvo „Metal“ kompiliatoriaus. Galutinių šešėliuoklių, atvaizdavimo, automobilio UV, „Niagara“ judėjimo ir spartos patikra lieka kūrėjo bandymų kopijai. Peržiūrose matyti žemėlapių apšvietimo pavyzdžiai ir modelių forma.
+UE 5.9 redaktoriuje patikrinome 20 grafų, 444 mazgus, 77 tekstūrų parametrų nuorodas ir 108 sujungtus medžiagų išvadus. Grafus atidarėme atskirame projekte su 64 jiems reikalingomis tekstūromis. Naudotas „NullRHI“. Kompiuteryje nebuvo „Metal“ kompiliatoriaus. Galutinių šešėliuoklių, atvaizdavimo, automobilio UV, „Niagara“ judėjimo ir spartos patikra lieka kūrėjo bandymų kopijai. Peržiūrose matyti žemėlapių apšvietimo pavyzdžiai ir modelių forma.

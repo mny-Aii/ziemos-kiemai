@@ -1,10 +1,10 @@
 # „Project1995“ · užduotis „Claude Code“
 
-Dirbk su „Project1995“ per „Unreal Engine 5.9“ redaktorių. Tikslas yra pagerinti žiemos grafikos, paviršių ir vizualinės fizikos kokybę ir išlaikyti dabartinį anime piešinį. Pirmiausia atverk `Concepts/08_E34.png`, `Concepts/07_Protektorius.png`, `Concepts/01_Kiemas.png` ir `Docs/Components.md`. Palygink su tikru žaidimo vaizdu. Tikrasis žaidimas lemia mastelį, objektų išdėstymą ir valdymą. Aštuoni kadrai yra siekiamos kokybės nuorodos.
+Dirbk su „Project1995“ per „Unreal Engine 5.9“ redaktorių. Tikslas yra pagerinti žiemos grafikos, paviršių ir vizualinės fizikos kokybę ir išlaikyti dabartinį anime piešinį. Pirmiausia atverk `Concepts/08_E34.png`, `Concepts/07_Protektorius.png`, `Concepts/01_Kiemas.png` ir `Docs/Components.md`. Palygink su tikru žaidimo vaizdu. Tikrasis žaidimas lemia mastelį, objektų išdėstymą ir valdymą. Vienuolika kadrų rodo siekiamą vaizdo kokybę. Pagrindinio veikėjo bruožams pirmiausia atverk [Vaido portretą](Characters/Art/VaidasV2_Portretas.png), [3D vaizdą](Preview/VaidasV2_3D.png) ir [11 kadrą](Concepts/11_Susitikimas.png).
 
 ## Bibliotekos gavimas
 
-Vieša grafikos biblioteka yra [mny-Aii/ziemos-kiemai](https://github.com/mny-Aii/ziemos-kiemai). Jei jos dar nėra vietiniame kompiuteryje, atskirame darbiniame kataloge už žaidimo projekto ribų paleisk `git clone --depth 1 https://github.com/mny-Aii/ziemos-kiemai.git`. Jei biblioteka jau yra, patikrink jos versiją, neperrašyk vietinių darbų. Visi šios užduoties santykiniai išteklių keliai skaičiuojami nuo bibliotekos šaknies. Patikrink `manifest.json` bei `UE5.9/assets.json`.
+Vieša grafikos biblioteka yra [mny-Aii/ziemos-kiemai](https://github.com/mny-Aii/ziemos-kiemai). Jei jos dar nėra vietiniame kompiuteryje, atskirame darbiniame kataloge už žaidimo projekto ribų paleisk `git clone --depth 1 https://github.com/mny-Aii/ziemos-kiemai.git`. Jei biblioteka jau yra, patikrink jos versiją, neperrašyk vietinių darbų. Visi šios užduoties santykiniai išteklių keliai skaičiuojami nuo bibliotekos šaknies. Patikrink `manifest.json`, `Characters/assets.json` ir `UE5.9/assets.json`.
 
 ## Darbo ribos
 
@@ -33,7 +33,7 @@ Pagrindas yra Project1995 revizija `6993b473`. Tai UE 5.9 „Blueprint“ projek
 
 1. Perskaityk vietinę konfigūraciją ir patikrink skirtumus nuo minėtos revizijos, tikslines platformas bei kokybės lygius. Žemiau išvardytus veiksmus pirmiausia atlik bandymų kopijoje.
 2. Prieš keitimą užfiksuok tikrus rastus failų ir objektų kelius, padaryk palyginimui dienos ir vakaro kadrus, išmatuok pradinį CPU, GPU laiką ir vaizdo atmintį. Saugok kitų autorių pakeitimus. Dvejetainius UE objektus keisk per redaktorių ar jo API. Pernaudok esamus kontaktus, fizines medžiagas, dienos ciklą, vaizdo stilizavimą ir „Niagara“ sistemas. Dubliuojamus baltus diskus bandymų kopijoje paslėpk per jau prieinamus vizualinius parametrus, kai naujas efektas veikia.
-3. Vadovaukis `Docs/Importas.md`. Iš šalia esančio paketo `manifest.json`, `Textures/`, `Meshes/`, `Docs/`, `Concepts/` ir `Preview/` pasiimk atitinkamus išteklius. Jei biblioteka yra atskirame kataloge, jos vietą surask prieš pradėdamas importą. Pirmiausia išbandyk vienus vartus, vieną sniego medžiagą, kairį batą, vieną rato juostą ir balos bangą. Išsaugok esamą žaidimo valdymą, kamerą, vairavimo fiziką, misijas, NPC, inventorių ir lietuvišką sąsają.
+3. Vadovaukis `Docs/Importas.md`. Iš šalia esančio paketo `manifest.json`, `Textures/`, `Meshes/`, `Characters/`, `Docs/`, `Concepts/` ir `Preview/` pasiimk atitinkamus išteklius. Jei biblioteka yra atskirame kataloge, jos vietą surask prieš pradėdamas importą. Pirmiausia išbandyk vienus vartus, vieną sniego medžiagą, kairį batą, vieną rato juostą ir balos bangą. Išsaugok esamą žaidimo valdymą, kamerą, vairavimo fiziką, misijas, NPC, inventorių ir lietuvišką sąsają.
 
 ## 2. Stilius ir importas
 
@@ -41,7 +41,7 @@ Išlaikyk žaidimo 1995 m. Lietuvos mikrorajoną. Dieną naudok pilkšvą dangų
 
 - Įkelk šaltinius į atskirą `/Game/ZiemosKiemai/` šaką bandymų kopijoje. Išsaugok grupes ir failų vardus. Naudok esamus pagrindinių medžiagų grafus bei parametrizuotus variantus. Nedubliuok jau importuoto turto.
 - `_BC` yra sRGB. Alfa yra tiesinis dengiamumas, jį išlaikyk. `_N` yra tangentinis „DirectX“ normalės vektorius, sRGB išjungtas, „Normalmap“, G nekeisti. `_ORM` tiesinis, R aplinkos okliuzija, G šiurkštumas, B metališkumas. `_H` yra 16 bitų aukštis, linijinis, tikrink išsaugotą tikslumą. `_FX` ir `Noise_MacroBrush` yra tiesiniai duomenys. UV, aukščio nulį ir fizinį mastelį imk iš atitinkamos grupės aprašo. Nustatyk mip lygius ir anizotropinį filtravimą, atlasuose neleisk persilieti langeliams.
-- Vartams skirk visą 3,072 × 2,304 m nominalų motyvą, pritaikytą išmatuotai angai. Varstomoms durims išskaidyk varčias pagal `Docs/Garages.md`. Palik esamas spynų sąveikas. Jei yra tikros 3D spynos, uždenk nupieštas. Gretimiems garažams stabiliai pagal pastato ID paskirstyk šešias spalvas, vienoje eilėje nekartok to paties numerio. Mūras turi tęstis per siūles, apdailos atlaso ketvirčiai turi likti atskiri. Daugiabučių modulius derink su esamų balkonų ir langų masteliu pagal `Docs/Blocks.md`.
+- Vartams skirk visą 3,072 × 2,304 m nominalų motyvą, pritaikytą išmatuotai angai. 4K vartams naudok `Docs/Gates.md` ir `Docs/GarageUV.md`. Ankstesni 2K variantai pateikti `Docs/Garages.md`. Palik esamas spynų sąveikas. Jei yra tikros 3D spynos, uždenk nupieštas. Gretimiems garažams stabiliai pagal pastato ID paskirstyk šešias spalvas, vienoje eilėje nekartok to paties numerio. Mūras turi tęstis per siūles, apdailos atlaso ketvirčiai turi likti atskiri. Daugiabučio langus ir balkonus derink pagal `Docs/FacadeUV.md`.
 - Naudok `Snow_Powder`, `Snow_Pack`, `Slush`, `Mud_Churn`, `Mud_Pool`, `Asphalt_Dry`, `Asphalt_Thaw` ir `Grass_Winter`. Dangų ribas formuok tame pačiame pasaulio koordinačių lauke, kurį naudoja kontaktai. Triukšmas padeda paslėpti kartojimą. Juo neiškraipyk protektoriaus fazės. Maišyk pagal realų dangos storį, nuolydį ir drėgmę. Seklių balų kraštus apibrėžk aukščiu ir šlapio grunto kauke. Žr. `Docs/Materials.md`.
 
 ## 2.1. Fotorealistiškesnės garažų sienos
@@ -50,11 +50,27 @@ Palygink `Preview/Masonry.jpg` su `Concepts/01_Kiemas.png`. Naudok `Docs/Facade.
 
 Atidaryk `/Game/ZiemosKiemai/Materials/M_ZK_Masonry`. Grafas iš pradžių naudoja `Salmon`. Sukurk atskirus abiejų 4K sienų medžiagos egzempliorius, kartu pakeisk `BC`, `N`, `ORM` ir `FX`. `H` yra atskiras 16 bitų aukštis nuo 0 iki 20 mm. Rodyk nuskilimus ir skiedinio gylį šonine šviesa. Drėgmę stiprink ties cokoliu bei tikrose aptaškymo vietose. Smulkią faktūrą susilpnink tolumoje, kad neužgožtų šiltų anime spalvų. Tikrink iš 0,5 m, 3 m ir įprastos automobilio kameros, dieną bei šviečiant garažo lempai. Neuždenk vartų ar apdailos.
 
+### Vartai ir furnitūra
+
+Pagal [GarageUV](Docs/GarageUV.md) atskirk `SM_Garazai_6A` ir `6B` vartus priekio lizde 0. Ties vietiniu Y = −16 cm dvylikai angų naudojamos penkios UV0 sritys. Variantą parink ir pagal angos numerį išilgai X. Perskaičiuok `GateUV = (UV0 − MinUV) / (MaxUV − MinUV)`. Prieš taikydamas `Clamp` patikrink ribas ir paviršiaus kryptį. Pavieniam `SM_Garazas_anime` išmatuok atskirą projekciją ir išsaugok pirminę vartų kaukę.
+
+Pagal [Gates](Docs/Gates.md) išbandyk `M_ZK_Gates` su `Pine`. Visus žemėlapius lygiuok pagal abi varčias, sandūrą palik ties U = 0,5. `Parts_FX` atskiria staktą ir vyrius R, spyną G bei numerį B. Po tikra [furnitūra](Docs/Fittings.md) atkurk [skardą](Docs/Sheet.md) 80 cm žingsniu, įskaitant normalę ir aukštį.
+
+### Garažų stogai
+
+Abiejų eilių lizde 2 naudok [Roof](Docs/Roof.md) ir `M_ZK_Roof`. Kas antro lauko U apverstas. Vientisam 18 × 6,16 m viršui ties Z ≈ 260 cm taikyk `RoofUV = (LocalXY + (900,600)) / 360` centimetrais, `Wrap` ir vienodai orientuotas normales. `FX.G` valdo vandens kaupimąsi, `FX.B` sulaiko sniegą. Kraštams ir sąramoms naudok [Coping](Docs/Coping.md) juostas su bendra U pradžia, 204,8 cm žingsniu ir ribojama V.
+
+### Tik daugiabučių išorė
+
+**`M_ZK_Front` skirtas tik peržiūrai.** Pagal [FacadeUV](Docs/FacadeUV.md) abiejų namo medžiagų kopijose įmaišyk `Courtyard` arba `Weathered` per nekeistą UV0. Išorės svoris yra `saturate(ExteriorGain × BC.a) × (1 − max(gl, FX.b)) × AllowedFaces`, kur `gl` yra esama pirminio `T_Namas` stiklo atranka pagal `B − R ≥ 0.05` ir lango vietą. Svorį taikyk visiems išorės kanalams, viso fasado skaidrumo nekeisk. Išsaugok visus 110 stiklo fragmentų, kambarius, užuolaidas, skalbinius ir naktinį apšvietimą.
+
+Pagal `FX.R` derink [rėmus](Docs/Frames.md), pagal `FX.G` – [balkonus](Docs/Parapet.md). Atskiriems rėmams ir kiauriems turėklams išsaugok jų pačių alfa angas. [Exterior](Docs/Exterior.md) betono plokštes ir cokolį ribok aklinomis sienomis. Pirmam bandymui nustatyk `AllowedFaces=0` ant stogo, šonų ir ištemptos galinės plokštumos ties Y = −1200 cm. Laikykis žaidimo penkių aukštų ir aštuonių balkonų išdėstymo, net kai 09 piešinys skiriasi.
+
 ## 2.2. Kėbulas, stiklai ir žibintai
 
 Pirmą vaizdo bandymą daryk su tikru žaidimo automobiliu garažų kieme. Pasiek 08 kadro apšvietimo gylį ir 07 kadro detalumą ties kontaktu. Saugok tamsiai mėlynus plokštumų tonus, dailininko kontūrą ir pieštą dangaus juostą. Patikrink geometrijos normales, tangentus, UV ir atspindžius slenkant kamerai nuo žibinto iki priekinio sparno. Ant plokščio paviršiaus teisingo silueto neatkurs vien tekstūra. Jei kliudo geometrija, dokumentuok konkrečią vietą, o originalaus modelio nekeisk.
 
-1. Skaityk `Docs/Car.md`, `Auto.md`, `Coat.md`, `Rubber.md` ir `Shaders.md` iš Docs aplanko. Vadovaukis jame pateikta 17 UE 5.9 medžiagų grafų kėlimo tvarka. Kompiliuok atskirame projekte su tikru atvaizdavimu. Atidaryk po vieną grafą ir patikrink „Substrate“, normalių mėginius, tikslinį RHI, permatomumo rūšiavimą, abiejų pusių apšvietimą bei „Niagara Mesh Particles“. Vien importo patikros neužtenka.
+1. Skaityk `Docs/Car.md`, `Auto.md`, `Coat.md`, `Rubber.md` ir `Shaders.md` iš Docs aplanko. Vadovaukis jame pateikta 20 UE 5.9 medžiagų grafų kėlimo tvarka. Kompiliuok atskirame projekte su tikru atvaizdavimu. Atidaryk po vieną grafą ir patikrink „Substrate“, normalių mėginius, tikslinį RHI, permatomumo rūšiavimą, abiejų pusių apšvietimą bei „Niagara Mesh Particles“. Vien importo patikros neužtenka.
 2. Patikrink faktiškai sukurtų `Kebulas`, `Kebulas_Durys`, `Kebulas_Salonas` medžiagų pakeitimus vykdymo metu. `SM_KA_Masina_*` lizdai skiriasi nuo `SM_P95_E34`. Pasilik `T_Masina1`, `MPC_Anime`, originalias tamsių dažų ir lempų kaukes. Į vietinius medžiagų variantus perkelk tik reikalingas grafų šakas. Palik `Purvas`, `Stabdo`, `Zibintai` bei esamus posūkius veikti, kai šie signalai jau prieinami. Nekeisk žibintų logikos.
 3. Kėbulo dažų srityje naudok `M_ZK_Lacquer` ir `M_ZK_WetPaint` pavyzdžius. Pasirink lako ir lietaus UV mastelį atskirai. Slenksčiams įmaišyk `ArchClay`, `Salt` ir `Wheel` tik pagal realų užterštumą. Lašus rišk prie skardos. Sukant kamerą turi judėti jų atspindžiai. Palik aiškų šviesos kritimą ant kapoto, stogo ir sparnų bei minkštą šešėlį po važiuokle. Šiltas ir šaltas apšvietimas turi veikti abu.
 4. Atskirai patikrink priekinį ir galinį langus, šildymo gijas, valytuvo lanką bei sroveles. KA stiklas gali būti nepermatomas. Jeigu už jo trūksta salono, išsaugok iliuziją esamame medžiagos modelyje. Ant lęšių prizmės matomos ir išjungus šviesas. Galiniam raudonam, baltam ir gintariniam segmentui naudok atskiras kaukes.
@@ -96,7 +112,15 @@ Imk tikrą kiekvieno rato atramos tašką bei kryptį po fizikos žingsnio. Atsi
 5. Artimame plane kaip 07 kadre suskaidyk purslą į plėvelę `Jet_Fan`, lanką `Jet_Arc`, atsiskiriančią `Jet_Thread` giją, klampią `Jet_Rope` srovę ir atskirus besisukančius lašus. Pagal `Docs/Jets.md` ir `Docs/Shaders.md` priskirk apšviestas medžiagas. Kraštų šviesumas turi reaguoti į kameros kryptį. Ploną vandens centrą palik permatomą. Moliui naudok `Clay_Clod`, sniegui `Snow` su silpna sklaida, ledą palik kampuotą. Per balą tiesiai važiuojantis automobilis išstumia vandenį į abi puses. Šonu slystant stumiamame krašte turi augti tankis, greitis ir išmesto grunto dalis. Nuo rato atsiskyrę kūnai juda pasaulyje.
 6. Smulkų purslą papildyk `WeatherFX` sekomis. Iš `Spray` pasirink po vieną pastovų variantą. `Wheel` žymei naudok realų nusileidimo kontaktą ant dangos arba kėbulo. Nuėmus visus plokščius akcentus artimo plano purslas turi išlaikyti tūrį. Atskirai nufilmuok kairį ir dešinį slydimą, balą, sausą kelkraštį bei švarų lėtą važiavimą.
 
-## 6.1. Trumpa scena prie laiptinės
+## 6.1. Vaidas ir Deimis
+
+1. Pirmenybę teik Vaido panašumui. Atsiversk [frontalų portretą](Characters/Art/VaidasV2_Portretas.png), [tris Vaido rakursus](Characters/Art/VaidasV2.png) ir [Deimio rakursus](Characters/Art/Deimis.png). Laikykis [11 kadro](Concepts/11_Susitikimas.png) veidų bei akių linijos. Palik žaidimo aprangą. Ankstesnis 06 kadras skirtas tik judesiui ir efektams.
+2. Pradėk nuo [dviejų konkretiems UV0 skirtų sluoksnių](Docs/Characters.md). Patikrink veikiančio komponento `SK_VaidasV2` ir `SK_Deimis` lizdą 1 bei dinaminius medžiagų egzempliorius po inicializacijos. Tik šiems modeliams importuok `Textures/Faces/T_Faces_VaidasV2_Color.png` arba `T_Faces_Deimis_Color.png`. Medžiagos kopijoje maišyk `lerp(Tex.rgb, FaceOverlay.rgb, FaceOverlay.a * saturate(FaceStrength))` prieš odos apšvietimą. Išlaikyk pirminį alfa kanalą ir `M_KA_Zmogus` parametrus. Nei kūno, nei visų priešininkų bendros medžiagos nekeisk. Nesukeisk viso portreto su UV atlasu.
+3. Vaido [savarankišką 3D galvą](Characters/Sculpt/VaidasV2.glb) palygink su pirmaisiais bandymais iš priekio ir šono. Kaktos raukšlė, akių gylis, nosies ilgis, skruostų įdubos ir platus smakras turi būti atpažįstami. Jei esamas siluetas riboja panašumą, atskiroje modelio kopijoje išbandyk [lengvesnį galvos OBJ ir jo nuosavą spalvos atlasą](Docs/Sculpt.md). Abu nauji modeliai yra statiniai. Prieš keisdamas galvą patikrink kaklo ribą, svorius, visus LOD, šešėlius ir skeleto judesį. Jei tam trūksta paruošto sujungimo, palik suderintą esamo veikėjo sluoksnį, o naują modelį parodyk atskirai.
+4. Pagal [kepurės](Docs/Cap.md) ir [akinių](Docs/Glasses.md) aprašus suderink priedus su kaulu `head`. GLB dėvimą kepurę jau turi. OBJ variantui pridėk ją atskirai. Siuvinys naudoja `T_Faces_Tiger_Color` alfa kanalą. Lęšius ir rėmelį laikyk atskiruose lizduose su ta pačia transformacija. Deimio žilus plaukus ir žemai surištą uodegėlę rodo portretai. Esamo modelio megzta kepurė lieka geometrijos dalimi. Jei reikia kito silueto, atskirai paruošk plaukų ir pakaušio geometriją, pašalink kepurę tik vizualinėje kopijoje ir patikrink vaizdą iš nugaros. Vien spalvos sluoksniu plaukų formos neatkursi.
+5. Atskiroje scenoje pateik Vaido portreto kampą, abu veikėjus iš šono ir bendrą 11 kadro kompoziciją. Dieną ir po laiptinės lempa patikrink, ar akinių atspindžiai neuždengia vyzdžių, antakių kontūrai nesidvigubina ir ties smilkiniais nesimato spalvos ribos. Jei reikia, derink spalvų perėjimą tik išoriniame kaukės pakraštyje.
+
+## 6.2. Trumpa scena prie laiptinės
 
 Vadovaukis `Concepts/06_Laiptine.png`, `Docs/Action.md` ir `Docs/Blood.md`. Redaktoriuje išsiaiškink esamą `BP_KA_Smugis` bei `M_KA_Blyksnis` grandinę. Patikrink `Kraujas`, `Blokas`, `Seed`, `Dydis` ir ar žaidėjas su priešu nesukuria to paties kontakto du kartus. Be naujos kovos logikos pasinaudok jau gaunamu patvirtintu vizualiniu signalu. Blokui palik vieną trumpą pieštą akcentą. Ore praskriejęs judesys nepalieka kontakto dėmės. Tik patvirtintam atitinkamam poveikiui pridėk kelis vyno spalvos 3D lašus, ploną potėpį, nedidelę audinio dulkių arba iškvėpimo seką. Iš `Flecks` parink vieną seką. `Blood` dėmę ant pakopos ar sienos kurk pagal tikrą nusileidimo vietą ir paviršiaus normalę. Ant vertikalios sienos lašai teka žemyn, į sniegą susigeria, baloje praskysta. Patikrink „Receives Decals“ ir apribok projekcijos storį. Tame pačiame kadre gali matytis bato slydimas, purslai ir pado žymė. Išsaugok esamą žalos, kameros, garso ir laiko elgesį.
 
@@ -113,6 +137,10 @@ Užbaik bandymų kopijoje veikiančiais grafikos ištekliais ir pateik naujų fa
 
 | Bandymas | Matomas rezultatas |
 |---|---|
+| Vaidas ir Deimis iš priekio bei pasukus galvą | Vienas akių ir lūpų kontūras, matomi vyzdžiai, nėra dvigubos galvos. Priedai nejuda atskirai nuo galvos. Prie vairo ir laiptinėje išlieka esama animacija |
+| Visos 12 vartų angų ir pavienis garažas iš arti | Varčios telpa nišose, mūras ir sąramos švarūs, kiekvienoje vietoje viena spyna |
+| Šlapias garažų stogas ir atlydys | Siūlės tęsiasi per šešis laukus, lopai nesikartoja veidrodine tvarka, sniegas nesidubliuoja |
+| Tas pats daugiabutis prieš ir po pakeitimo dieną bei naktį | Sutampa šviečiantys langai ir interjerai. Už turėklų matosi skalbiniai. Ant aklinos sienos neatsiranda langų |
 | Šlapias E34 iš galo, kamera aplink automobilį | Ant lako slenka atspindys, išlieka tamsus anime tonas. Įjungus stabdžius ir atidarius duris veikia visi originalūs elementai |
 | Pirmi trys kadrai molyje, išvažiuojant ant sniego ir asfalto | Nėra tarpelio ties galine kontakto briauna, protektoriaus fazė tęstinė. Balos krašte išlieka drėgmė |
 | Prasilenkimas, blokas ir patvirtintas kontaktas prie laiptinės | Vienas poveikis vienam įvykiui, išliekančios žymės atitinka paviršių. Blokas nepalieka kraujo |

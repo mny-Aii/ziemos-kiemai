@@ -1,0 +1,22 @@
+# Blender 5.2.0 LTS MTL File: 'None'
+# www.blender.org
+
+newmtl M_Vaidas_Albedo
+Ns 102.399994
+Ka 1.000000 1.000000 1.000000
+Ks 0.180000 0.180000 0.180000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+# Assign PNG after UE import: map_Kd ../Art/VaidasV2_Albedo.png
+
+newmtl M_Vaidas_Sculpt
+Ns 102.399994
+Ka 1.000000 1.000000 1.000000
+Ks 0.180000 0.180000 0.180000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+# Assign PNG after UE import: map_Kd T_VaidasV2_Sculpt.png

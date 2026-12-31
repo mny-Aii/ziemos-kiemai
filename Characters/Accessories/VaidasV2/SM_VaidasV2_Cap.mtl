@@ -1,0 +1,44 @@
+# Flat wearable textile palette. Bind the transparent patch in the engine.
+newmtl M_Cap_Navy
+Kd 0.0140 0.0170 0.0290
+Ks 0.2000 0.2400 0.3100
+Ns 18
+d 1
+illum 2
+
+newmtl M_Cap_Underside
+Kd 0.0070 0.0080 0.0150
+Ks 0.0890 0.1260 0.1590
+Ns 11
+d 1
+illum 2
+
+newmtl M_Cap_Seams
+Kd 0.0320 0.0360 0.0510
+Ks 0.2400 0.2600 0.3100
+Ns 21
+d 1
+illum 2
+
+newmtl M_Cap_Edge
+Kd 0.2400 0.2300 0.2100
+Ks 0.3100 0.2800 0.2340
+Ns 19
+d 1
+illum 2
+
+newmtl M_Cap_Buckle
+Kd 0.3200 0.2900 0.2600
+Ks 0.6300 0.6000 0.5800
+Ns 58
+d 1
+illum 2
+
+newmtl M_Cap_Embroidery
+Kd 1 1 1
+Ks 0.13 0.13 0.13
+Ns 13
+d 1
+illum 2
+# Assign PNG after UE import: map_Kd ../../../Textures/Faces/T_Faces_Tiger_Color.png
+# Assign PNG after UE import: map_d -imfchan m ../../../Textures/Faces/T_Faces_Tiger_Color.png

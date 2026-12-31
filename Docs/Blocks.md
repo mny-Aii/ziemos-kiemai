@@ -1,5 +1,7 @@
 # Daugiabučio fasadas ir šaligatvis
 
+[Nauji 4K fasadai ir langų apsauga](FacadeUV.md) · [Langų rėmai](Frames.md) · [Balkonai](Parapet.md)
+
 Penktojo kadro daugiabučiui parinktos šiltai pilkos surenkamojo betono plokštės, balkšvi rėmai, melsvi stiklai ir dviejų spalvų balkonai. Pirmajame kadre matomą foną galima surinkti iš tų pačių modulių. [Peržiūra](../Preview/Blocks.jpg) rodo pagrindines spalvas, be scenos apšvietimo.
 
 | Rinkinys | Paviršius | UV 0–1 plotis × aukštis | Baltos vertės aukštis |

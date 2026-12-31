@@ -1,0 +1,89 @@
+[
+  {
+    "path": "Characters/Accessories/Deimis/Deimis_Glasses.mtl",
+    "sha256": "164fce11dd150c78cfbe9b5e7831ad2ecd7843756dc8d45de25a7508a41551c8",
+    "bytes": 520
+  },
+  {
+    "path": "Characters/Accessories/Deimis/SM_Deimis_Frame.obj",
+    "sha256": "6461c3defdfa66427b3ad9f6c7ec0d3b427d8021aca9310f9c90cb8da98040d4",
+    "bytes": 880517,
+    "triangles": 9504
+  },
+  {
+    "path": "Characters/Accessories/Deimis/SM_Deimis_Lenses.obj",
+    "sha256": "36b8e1be5820f636ccbdd21559a6bd1191a982f31fbf58a325a159e161ae7bcd",
+    "bytes": 414465,
+    "triangles": 4608
+  },
+  {
+    "path": "Characters/Accessories/VaidasV2/SM_VaidasV2_Cap.mtl",
+    "sha256": "8115f7c2d6924d3e56f7ae15de4c755244c12be1736f4e9614d45d531a686b49",
+    "bytes": 757
+  },
+  {
+    "path": "Characters/Accessories/VaidasV2/SM_VaidasV2_Cap.obj",
+    "sha256": "ff4d04bdbe2bc5306ea1a1c26a4b18c3c7273842c5acd089e8d4ea0da5399f60",
+    "bytes": 2257475,
+    "triangles": 21606
+  },
+  {
+    "path": "Characters/Art/Deimis.png",
+    "sha256": "5f4361e817b54ce21383c65d1dd9b0c3761d642ef8ba69462275634f8e975ff5",
+    "bytes": 2562698,
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "path": "Characters/Art/Deimis_Albedo.png",
+    "sha256": "401223e74a3db3e112b94ffc6b4cc3d381014ba510411616181724539e0be92a",
+    "bytes": 3119655,
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "path": "Characters/Art/VaidasV2.png",
+    "sha256": "427bac5e4c8e0e5fc271ff07c905a7e1d7bced9e94196d8e2dc9f8d974e8e825",
+    "bytes": 2228095,
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "path": "Characters/Art/VaidasV2_Albedo.png",
+    "sha256": "410e0fef21c9878f87def2f56237324d46d62365a4d1947354c4e710bff2e525",
+    "bytes": 2409058,
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "path": "Characters/Art/VaidasV2_Portretas.png",
+    "sha256": "91f1df60fd41f967f7a09828f3b485cbf724d7228146b127685b57f1d854d1e3",
+    "bytes": 2336372,
+    "width": 1254,
+    "height": 1254
+  },
+  {
+    "path": "Characters/Sculpt/SM_VaidasV2_Head.mtl",
+    "sha256": "f2624a954111f4b62173a0590a75b7e131ed856b64c1fddf368e163936649f13",
+    "bytes": 496
+  },
+  {
+    "path": "Characters/Sculpt/SM_VaidasV2_Head.obj",
+    "sha256": "a67c280eadadf701d81bc2d5b2492e830730d7653823c17f312425b84d4397fa",
+    "bytes": 1761998,
+    "triangles": 20628
+  },
+  {
+    "path": "Characters/Sculpt/T_VaidasV2_Sculpt.png",
+    "sha256": "0c93bb1696d51265fdf75cf4f864b8c8b1f3547567378fe2efdc7c33f6f8001d",
+    "bytes": 18882374,
+    "width": 4096,
+    "height": 4096
+  },
+  {
+    "path": "Characters/Sculpt/VaidasV2.glb",
+    "sha256": "b3c19aae1aa4828509d3c58b3e2b82b238c23cf5575e0956f8bb15bbc0270fea",
+    "bytes": 26740896,
+    "triangles": 103214
+  }
+]

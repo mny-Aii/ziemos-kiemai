@@ -1,6 +1,6 @@
 # Iš kadro į atskiras medžiagas
 
-Aštuoni kadrai yra „ImageGen“ vizualiniai tikslai, sukurti pagal šešis pateiktus žaidimo vaizdus ir papildomą lašų fragmentą. Pirmi trys parodo tą patį kiemą skirtingu masteliu. Ketvirtame svarbiausias purvo perėjimas į vandenį, penktame – veidrodinis atspindys. Visi komponentai dedami ant savo paviršių. Šviesos, kontaktai ir atspindžiai kuriami scenoje.
+Vienuolika koncepcijų sukurta „ImageGen“ pagal pateiktus žaidimo vaizdus, lašų fragmentą ir veikėjų portretus. Pirmi trys parodo tą patį kiemą skirtingu masteliu. Ketvirtame svarbiausias purvo perėjimas į vandenį, penktame – veidrodinis atspindys. Visi komponentai dedami ant savo paviršių. Šviesos, kontaktai ir atspindžiai kuriami scenoje.
 
 ## 01 · Vakaras garažų kieme
 
@@ -51,6 +51,8 @@ Ant `Snow_Powder` kloti `Snow_V`, po to `Transfer_Snow` su to paties rato faze. 
 
 ## 06 · Prie laiptinės
 
+Šis kadras skirtas judesiui ir efektams. Vaido bei Deimio išvaizdai naudok [11 kadrą](../Concepts/11_Susitikimas.png) ir [naują veidų aprašą](Characters.md).
+
 ![Judesio lankas, pavieniai lašai, šaltas kvėpavimas ir pado slydimas](../Concepts/06_Laiptine.png)
 
 - Įėjimui naudok `T_Block_Entry`, betono paviršiui `T_Block_Panel`, takeliui `T_Block_Walk`. Kryptingą oranžinę šviesą kurk scenoje. Už aktorių palik gerai įskaitomą sieną.
@@ -86,6 +88,24 @@ Priekinės ir galinės padangos prie skirtingų dangų gali elgtis skirtingai. [
 | Asfaltas ir dvi šlapios vėžės | `Asphalt_Thaw`, `Wet_V` arba `Wet_Block` ir to paties rašto `Clay_TransferAsphalt`. Galinės vėžės gali persidengti su priekinėmis |
 
 [Esami automobilio medžiagų lizdai](Car.md) · [Aštuonios detalės](Auto.md) · [Šešios dangos](Coat.md) · [UE medžiagų grafai](Shaders.md)
+
+## 09 · Daugiabučio išorė
+
+[Spalvų ir senėjimo pavyzdys](../Concepts/09_Fasadas.png) · [Tikras dviejų tekstūrų išdėstymas](../Preview/Front.jpg)
+
+Fasadą dėk pagal [išmatuotą UV0](FacadeUV.md). Išlaikyk penkis aukštus, aštuonis balkonus ir visas stiklo sritis. Piešinyje aukštų ir balkonų skaičius skiriasi. Stiklo spalva peržiūroje užpildo skaidrias vietas. Žaidime ten matosi esamas stiklas ir kambariai.
+
+## 10 · Stogai ir vartai
+
+[Garažų eilė iš viršaus](../Concepts/10_Stogai.png) · [Šešeri vartai](Gates.md) · [Stogo dangos](Roof.md) · [Kraštų skarda](Coping.md) · [Modelių matmenys](GarageUV.md)
+
+Ant lopų ir ties užlaidomis keisk balų bei sniego svorį pagal stogo FX. Stogo šonų atlasą imk atskirai. Vartų priedus galima surinkti iš [furnitūros atlaso](Fittings.md) virš [švarios ar atsilupusios skardos](Sheet.md).
+
+## 11 · Susitikimas
+
+[Vaidas ir Deimis](../Concepts/11_Susitikimas.png) · [Vaido portretas](../Characters/Art/VaidasV2_Portretas.png) · [Veidų prijungimas](Characters.md) · [Vaido galvos modelis](Sculpt.md)
+
+Išlaikyk žaidimo aprangą. Šaltas kvėpavimas iš Action grupės apšviečiamas nuo laiptinės. Akinių lęšiai turi palikti vyzdžius matomus, o kepurės snapelio šešėlis turi keistis pasukus galvą.
 
 ## Pagal kadrus sukurtos penkios spalvų tekstūros
 

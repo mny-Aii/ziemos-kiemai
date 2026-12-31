@@ -2332,6 +2332,33 @@
       "sha256": "c246a00d191221eb354cccd73978c7cd763f31c72f3f0e4ca2f96507afcd887e"
     },
     {
+      "path": "Textures/Faces/T_Faces_Deimis_Color.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "Color",
+      "format": "sRGB 8bit",
+      "bytes": 2841016,
+      "sha256": "9bd15d1247d52eddb50da100e364aab9cbbe17ce12d34273418c941553ffa4fa"
+    },
+    {
+      "path": "Textures/Faces/T_Faces_Tiger_Color.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "Color",
+      "format": "sRGB 8bit",
+      "bytes": 3080937,
+      "sha256": "5d1e8071b39cc993eb5e08e43669ab0aa24364e69a8b1e21cd4395306c4a8a31"
+    },
+    {
+      "path": "Textures/Faces/T_Faces_VaidasV2_Color.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "Color",
+      "format": "sRGB 8bit",
+      "bytes": 4022604,
+      "sha256": "0b55c7ff8a9d0f310821b6d08e0fcaca7e1bd251643ab8e5e5396a6d2f9242af"
+    },
+    {
       "path": "Textures/Fittings/T_Fittings_Steel_BC.png",
       "width": 4096,
       "height": 4096,

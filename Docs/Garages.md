@@ -1,5 +1,7 @@
 # Garažų eilė
 
+[4K vartai](Gates.md) · [Furnitūra](Fittings.md) · [Stogai](Roof.md) · [Žaidimo UV0](GarageUV.md)
+
 [Fotorealistiškesnis 4K mūras ir artimo plano sienos medžiaga](Facade.md) naudoja tą patį plytų žingsnį. Toliau aprašytas pradinis 2K rinkinys.
 
 Atskirk sienos, vartų ir apdailos UV. Vartų raštą priskirk visai angai, o mūro siūles tęsk per gretimų garažų ribas. Įvažiavimui tinkamiausias šiltas `Apricot` mūras. Tamsesniu `Kiln` mūru galima pažymėti remontuotą sienos dalį, šviesiu `Lime` mūru – kitą garažų eilę.
