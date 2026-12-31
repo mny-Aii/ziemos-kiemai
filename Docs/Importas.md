@@ -17,6 +17,7 @@ Pirmiausia skaityk [UE medžiagų grafų diegimo tvarką](Shaders.md). Bibliotek
 
 | Nauji katalogai | Adresavimas ir mastelis |
 |---|---|
+| Masonry ir Facade | Abu 4K mūrus kartoti abiem ašimis. Pavieniam „Salmon“ naudoti „Clamp“ ir „Stretch to Power of Two“. [Sienų medžiagos](Facade.md) |
 | Auto | `Midnight`, `Grille`, `Trim` kartoti. Kitus riboti abiem ašimis. [Matmenys ir optika](Auto.md) |
 | Coat | `Wiper` ir `ArchClay` riboti abiem ašimis. Keturi kiti kartojami. [Matmenys ir kryptis](Coat.md) |
 | Rubber | Riboti U, kartoti V. [Sutapimas su vėže](Rubber.md) |
@@ -26,6 +27,6 @@ Pirmiausia skaityk [UE medžiagų grafų diegimo tvarką](Shaders.md). Bibliotek
 
 Visų failų, turinčių galūnę `_FX`, kanalų reikšmės priklauso nuo šeimos. Antai judesio apvadas ir vandens plėvelės storis naudoja skirtingas formules. Tikslūs aprašai pateikti [rinkinio lentelėje](../README.md).
 
-**Atmintis.** 642 failai sudaro biblioteką. Vienu metu į atmintį krauk tik tuo metu rodomus variantus ir tinkamus mip lygius. Žemesniam kokybės režimui mažink naudojamą raišką ir dalelių biudžetą. Originalus laikyk nepakeistus. Žymėms svarbūs alfa kanalai ir vienoda UV fazė.
+**Atmintis.** Bibliotekoje yra 657 tekstūrų failai. Vienu metu į atmintį krauk tik tuo metu rodomus variantus ir tinkamus mip lygius. Žemesniam kokybės režimui mažink naudojamą raišką ir dalelių biudžetą. Originalus laikyk nepakeistus. Žymėms svarbūs alfa kanalai ir vienoda UV fazė.
 
-**Patikra.** Visi 642 tekstūrų šaltiniai buvo importuoti į atskirą tuščią UE 5.9 projektą be vaizdo išvesties. Pakartotinėje sesijoje nuskaityti visų objektų nustatymai. Papildomai 20 OBJ sėkmingai importuota kaip „Static Mesh“. Įspėjimai buvo apie vietinės „Metal“ kūrimo aplinkos nebuvimą ir pasikartojančias variklio importavimo parametrų paieškas. Ši patikra neapėmė galutinės medžiagų kompiliacijos, veikimo žaidime ar spartos. Integracijos bandymus aprašo [Claude Code užduotis](../CLAUDE_CODE.md).
+**Patikra.** Visus 657 tekstūrų šaltinius importavome į atskirus UE 5.9 bandymų projektus be vaizdo išvesties. Pakartotinėje sesijoje nuskaityti visų objektų nustatymai. Papildomai 20 OBJ sėkmingai importuota kaip „Static Mesh“. Įspėjimai buvo apie vietinės „Metal“ kūrimo aplinkos nebuvimą ir pasikartojančias variklio importavimo parametrų paieškas. Ši patikra neapėmė galutinės medžiagų kompiliacijos, veikimo žaidime ar spartos. Integracijos bandymus aprašo [Claude Code užduotis](../CLAUDE_CODE.md).

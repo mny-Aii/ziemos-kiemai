@@ -10,6 +10,7 @@ Aštuoni kadrai yra „ImageGen“ vizualiniai tikslai, sukurti pagal šešis pa
 |---|---|---|
 | Pirmi žali vartai dešinėje | [T_Painted_Gate](../Textures/Painted/T_Painted_Gate_BC.png) | Atskirai iš šio kadro atkurtas statinis motyvas. Fiksuota spyna, viršutinės ir apatinės standumo juostos |
 | Aprūdiję kitų spalvų vartai | [T_Gate_Pine, Clay, Denim, Sage, Slate, Oxide](../Preview/Garages.jpg) | Išlaikyk projekto vartų UV ir skirtingą dažų spalvą. Mūro neuždenk |
+| Mūras prie vartų iš arti | [Baltic, Reclaimed arba Salmon](Facade.md) | 4K variantus kartok per sienos ilgį. Salmon fragmentą ribok konstrukcinėmis siūlėmis |
 | Šiltų plytų sienos | [T_Painted_Brick](../Textures/Painted/T_Painted_Brick_BC.png) arba [T_Brick_Apricot](../Textures/Garages/T_Brick_Apricot_BC.png) | Pieštas pavienis plotas arba kartojama medžiaga. Šviesą suteikia šviestuvas |
 | Stogeliai, sąramos ir cokolis | [T_Garage_Trim](../Textures/Garages/T_Garage_Trim_BC.png) | Keturios horizontalios juostos |
 | Už garažų matomi balkonai | [T_Painted_Loggia](../Textures/Painted/T_Painted_Loggia_BC.png), [Blocks](../Preview/Blocks.jpg) | Tolumoje viso balkono motyvas. Arčiau atskiri sienų, balkonų, langų ir laiptinės paviršiai |

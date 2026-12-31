@@ -2152,6 +2152,51 @@
       "sha256": "4e28ead2dc797eed0f9164d5cd35bfd21797c25785c85dbf33e1159c3d0a8923"
     },
     {
+      "path": "Textures/Facade/T_Facade_Salmon_BC.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 4010122,
+      "sha256": "44e245a7ef7f5755b6431ebbbe6bb00c039636e2fe1f3d7440e554b99c7b2829"
+    },
+    {
+      "path": "Textures/Facade/T_Facade_Salmon_FX.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 2016312,
+      "sha256": "9d5d19f358f86b9c9a2a4129ffddb93ce1cf219552031fa9636e60cd0131bc44"
+    },
+    {
+      "path": "Textures/Facade/T_Facade_Salmon_H.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 2673505,
+      "sha256": "ae7bf926f7bd10125b198150b8b573bd3f54133c3c29c02f4d5cf87c45f702eb"
+    },
+    {
+      "path": "Textures/Facade/T_Facade_Salmon_N.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 2973688,
+      "sha256": "9ca3045e8aadd933bbf03e71f404b03a7c55466d23e3d7e914e37a8b47f74fa5"
+    },
+    {
+      "path": "Textures/Facade/T_Facade_Salmon_ORM.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 1793725,
+      "sha256": "c246a00d191221eb354cccd73978c7cd763f31c72f3f0e4ca2f96507afcd887e"
+    },
+    {
       "path": "Textures/Flecks/T_Flecks_BeadArc_FX.png",
       "width": 2048,
       "height": 2048,
@@ -3842,6 +3887,96 @@
       "format": "linear data 8bit",
       "bytes": 1506607,
       "sha256": "4c733c81ea5a68208a349f4b562d72dc674927c60e391d985834263fcbea7b0f"
+    },
+    {
+      "path": "Textures/Masonry/T_Masonry_Baltic_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 25513244,
+      "sha256": "49e5f324238a9bf15e32933ba174f1e01fb9339c1a93d2987d022d1d4739cb26"
+    },
+    {
+      "path": "Textures/Masonry/T_Masonry_Baltic_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 24069864,
+      "sha256": "864f7fe48339d9b343e553793aad3e79ab57caddf7fd32bc0708dd150c28e9ab"
+    },
+    {
+      "path": "Textures/Masonry/T_Masonry_Baltic_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 26700700,
+      "sha256": "d0149ee47370b982db1dfc1e1f01881e238a20458624c64320f624309d531be7"
+    },
+    {
+      "path": "Textures/Masonry/T_Masonry_Baltic_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 29786242,
+      "sha256": "1032262082ada34863e34feb651e79af7fb4899b2b37224632bfa1cbf860f9fc"
+    },
+    {
+      "path": "Textures/Masonry/T_Masonry_Baltic_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 18846915,
+      "sha256": "56e7909df516b2597c3a2ed33c9f1021b8c010b28a02aa4c2a36f1e6e820305d"
+    },
+    {
+      "path": "Textures/Masonry/T_Masonry_Reclaimed_BC.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 24845259,
+      "sha256": "e5e57071a0fc557269b9e1d2072d9b685470f1ac45bd0bc659b969cc3a6db939"
+    },
+    {
+      "path": "Textures/Masonry/T_Masonry_Reclaimed_FX.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 24294231,
+      "sha256": "7c14ac886f897025a72428ec9734022ce828654ffecce9c6fe1b7549c5d6e400"
+    },
+    {
+      "path": "Textures/Masonry/T_Masonry_Reclaimed_H.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 26918823,
+      "sha256": "0aebd29308d9b71aabdee505661e62aba308cdf4a24edb5b48bf242afd5c1588"
+    },
+    {
+      "path": "Textures/Masonry/T_Masonry_Reclaimed_N.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 30849231,
+      "sha256": "f33082f0de9c00ecea70bb43c43f8cc608c6f6d754e34bd6645ef1bc7619a8aa"
+    },
+    {
+      "path": "Textures/Masonry/T_Masonry_Reclaimed_ORM.png",
+      "width": 4096,
+      "height": 4096,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 19073500,
+      "sha256": "a814813a08ba12ad530d0618858f9d22c058de3045b8e802f9dcb23042883c7e"
     },
     {
       "path": "Textures/Painted/T_Painted_Birch_BC.png",

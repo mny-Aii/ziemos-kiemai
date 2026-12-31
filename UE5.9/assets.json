@@ -25,6 +25,11 @@
     "bytes": 17629
   },
   {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_Masonry.uasset",
+    "sha256": "e93d26baba80f6e1e0f9860c9102f92cded0faebb5f70037dbe79baf4186248a",
+    "bytes": 21753
+  },
+  {
     "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_MudClod.uasset",
     "sha256": "15530ae862a91c19cacdf4a9787db6ae2d22292c484441ed9dcf13c48f1e2c8a",
     "bytes": 15511
@@ -233,6 +238,26 @@
     "path": "UE5.9/Content/ZiemosKiemai/Textures/Coat/T_Coat_PaintBeads_N.uasset",
     "sha256": "e2626c14f2720fb3a1f3093dce4d9cca263dbf51b7b28267d74ffc5c454f8493",
     "bytes": 3063970
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Facade/T_Facade_Salmon_BC.uasset",
+    "sha256": "31ab26d5a36a7898ed90e754a096a63ee1cd3813c6a03d5eef1e03df6ea8a4de",
+    "bytes": 3900095
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Facade/T_Facade_Salmon_FX.uasset",
+    "sha256": "b4af683359be7b9fab6bbf7eef61e8c6b8ab17a1262a94510420715c999155bf",
+    "bytes": 2400989
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Facade/T_Facade_Salmon_N.uasset",
+    "sha256": "018e2c661898e5bfd6896d37a764f8309e19dc58fb9e9dc1a6a5b38b6057088a",
+    "bytes": 3814489
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Facade/T_Facade_Salmon_ORM.uasset",
+    "sha256": "c6ba9f4496d5729637201a20e6378420ca1b6738c775fee06bd2c361f4128b8d",
+    "bytes": 1947515
   },
   {
     "path": "UE5.9/Content/ZiemosKiemai/Textures/Jets/T_Jet_Clay_FX.uasset",

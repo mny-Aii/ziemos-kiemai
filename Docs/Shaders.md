@@ -1,6 +1,6 @@
-# 16 „Unreal Engine 5.9“ medžiagų grafų
+# 17 „Unreal Engine 5.9“ medžiagų grafų
 
-[UE5.9/Content/ZiemosKiemai](../UE5.9/Content/ZiemosKiemai) yra atskiras redaktoriaus turinys. Aplanke `Materials` yra 16 redaguojamų paviršiaus medžiagų. Aplanke `Textures` yra 48 jų naudojamos tekstūros UE formatu. Šie 48 šaltiniai jau įtraukti į pagrindinius 642. [UE failų kontrolinės sumos](../UE5.9/assets.json).
+[UE5.9/Content/ZiemosKiemai](../UE5.9/Content/ZiemosKiemai) yra atskiras redaktoriaus turinys. Aplanke `Materials` yra 17 redaguojamų paviršiaus medžiagų. Aplanke `Textures` yra 52 jų naudojamos tekstūros UE formatu. Šių 52 tekstūrų šaltiniai jau įtraukti į 657 tekstūrų biblioteką. [UE failų kontrolinės sumos](../UE5.9/assets.json).
 
 ## Perkėlimas
 
@@ -9,6 +9,10 @@
 3. Paleisk redaktorių su įjungtu atvaizdavimu. Atidaryk medžiagas, sulauk kompiliavimo, peržiūrėk „Output Log“ ir „Platform Stats“. Pakartok tikslinėje platformoje. Pradėk nuo šlapio lako ant lenkto paviršiaus ir vieno vandens lašo. Jei versijos skiriasi, pirmiau atidaryk suderinamame atskirame projekte. Šaltinių PNG ir kanalų formulės leidžia atkurti reikalingus sluoksnius.
 4. Pagal [importo lentelę](Importas.md) į `/Game/ZiemosKiemai/Textures/<grupė>` importuok trūkstamus šaltinius. Sutikrink pavadinimus ir praleisk jau esančius. Pakartotiniam importui pasirink atitinkamo pavadinimo PNG iš pirminio katalogo `Textures`. Modelius iš `Meshes` importuok atskirai kaip „Static Mesh“.
 5. Kurk vaikinius medžiagų egzempliorius per „Create Material Instance“. Dalelių medžiagas galima priskirti „Niagara Mesh Renderer“. Automobilio grafai rodo atskirų paviršių efektą. Kėbulo ir ratų UV yra bendri su kitomis detalėmis, todėl prieš įmaišant medžiagą išskirk vietines kaukes. [Esamų lizdų ir parametrų lentelė](Car.md).
+
+## Garažų mūras
+
+`M_ZK_Masonry` turi keturis tekstūrų parametrus ir atskirus keramikos, skiedinio, apnašų bei drėgmės valdiklius. Numatytasis variantas `Salmon` skirtas nedideliam sienos fragmentui. [Du kartojami 4K variantai](Facade.md) naudoja tą patį grafą. Naudok `Baltic` arba `Reclaimed` spalvą, normalę, ORM ir FX kartu. Aukščio žemėlapis pridedamas kaip atskiras šaltinis.
 
 ## Kėbulas ir optika
 
@@ -48,4 +52,4 @@ Didesnėms čiurkšlėms pirmiausia patikrink UV kryptį. Parametrus keisk per g
 
 ## Patikros ribos
 
-UE 5.9 redaktoriaus sesijoje patikrinti 16 grafų, 315 mazgų, 61 tekstūros parametro nuoroda ir 87 susieti medžiagų išvadai. Grafai atidaryti atskirame projekte su 48 jiems reikalingomis tekstūromis. Naudotas „NullRHI“. Kompiuteryje nebuvo „Metal“ kompiliatoriaus. Galutinių šešėliuoklių, atvaizdavimo, automobilio UV, „Niagara“ judėjimo ir spartos patikra lieka kūrėjo bandymų kopijai. Peržiūrose matyti žemėlapių apšvietimo pavyzdžiai ir modelių forma.
+UE 5.9 redaktoriuje patikrinome 17 grafų, 347 mazgus, 65 tekstūrų parametrų nuorodas ir 92 sujungtus medžiagų išvadus. Grafus atidarėme atskirame projekte su 52 jiems reikalingomis tekstūromis. Naudotas „NullRHI“. Kompiuteryje nebuvo „Metal“ kompiliatoriaus. Galutinių šešėliuoklių, atvaizdavimo, automobilio UV, „Niagara“ judėjimo ir spartos patikra lieka kūrėjo bandymų kopijai. Peržiūrose matyti žemėlapių apšvietimo pavyzdžiai ir modelių forma.
