@@ -1,0 +1,322 @@
+[
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_ClayClod.uasset",
+    "sha256": "9acffada0bd14dd5a50fd213eae2b44e84a9599f13fc12d6c54b3cf82f3dc5d5",
+    "bytes": 15537
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_ClayRope.uasset",
+    "sha256": "ac2be2cfc2717cb6300479ae2762a44f75c1ad57041fd56a9bee880194d33957",
+    "bytes": 14854
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_Glass.uasset",
+    "sha256": "1aa95b3d806f2ff801622609f3673b6b1816354192580da04395e573cd8de0f1",
+    "bytes": 13318
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_HeadLamp.uasset",
+    "sha256": "4039f9c4744f9643c55ab0f500a48e13ef8f811118737a4d44d183ed900d190f",
+    "bytes": 16451
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_Lacquer.uasset",
+    "sha256": "756cceb0caf93bf28e40d0ed815fa4fbc747c3689b9f3f1cd1c801e2febc3730",
+    "bytes": 17629
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_MudClod.uasset",
+    "sha256": "15530ae862a91c19cacdf4a9787db6ae2d22292c484441ed9dcf13c48f1e2c8a",
+    "bytes": 15511
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_MudThread.uasset",
+    "sha256": "6ebd25e2deb4686b1ffd1a0bed445bc3694a7dc591de5897ba0862444b9ca99a",
+    "bytes": 14836
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_RearGlass.uasset",
+    "sha256": "0acd313e896309a2f0c8c64aee144275e9bd8cb197d7107ec0b319d28cb95ed1",
+    "bytes": 13346
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_Rim.uasset",
+    "sha256": "593b13a25bb6fc162b1b635e9255084d4198efe6e58f1d21ed86905d20f4b30a",
+    "bytes": 11381
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_SlushFan.uasset",
+    "sha256": "6c54fc611afbc89003fd614b7337e96bc4aa069d9fc2bf53f982df9b847436a5",
+    "bytes": 14841
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_SnowClump.uasset",
+    "sha256": "b6f3321c7910ad76ed8e523392266332e9ed1592c52dbe07aa9536661548abe2",
+    "bytes": 17490
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_TailLamp.uasset",
+    "sha256": "ac68ca7a9e3d6a722bf193e0ac09bde79cb4a1f1121eb5a63468dc299cd3de82",
+    "bytes": 16447
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_Tread.uasset",
+    "sha256": "6d13c054a2311ab25bd2dbafb0fd0fe784490319c3925ffb368d9aee061b0188",
+    "bytes": 16825
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_WaterDrop.uasset",
+    "sha256": "3394ef5f06cc46e85fc9264c7eebebf8dcdd29d1c463bca6b0980bc35c9c389a",
+    "bytes": 12669
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_WaterFan.uasset",
+    "sha256": "0ce4d7b856bdd6609d3206a70049d35aaadc4e07f069c5aeb0e1b60adb15e0b6",
+    "bytes": 17661
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Materials/M_ZK_WetPaint.uasset",
+    "sha256": "ccf0e5933254f2504a0de72d56e6a2caf7449cf9a6f061917a11d98a4394b814",
+    "bytes": 25026
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_Alloy_BC.uasset",
+    "sha256": "2c837a52cbaddeffacade7b0a0a63a759bab7a18e965282d5d90c158893037c4",
+    "bytes": 3082278
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_Alloy_N.uasset",
+    "sha256": "163886d2bef91c190db134ef0153c188902ba4a899c070a6bf881956e28c0843",
+    "bytes": 4490306
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_Alloy_ORM.uasset",
+    "sha256": "1db7a024573fd229ca407c5b8862954f9be812d1e8ae0f84307cc0da6d3a79c1",
+    "bytes": 2768400
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_HeadLens_BC.uasset",
+    "sha256": "485dd35ec09d12ab9c3a87732ab4920016ce7df72b3d5f4822464c7848c63f5f",
+    "bytes": 3245470
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_HeadLens_FX.uasset",
+    "sha256": "8fbdb6e3e5eb0227a3c3ee02a9ffb788852ea1ccff0b70fdab4c1540aae60a34",
+    "bytes": 1069646
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_HeadLens_N.uasset",
+    "sha256": "18eb827b9112a8f407ceea8d4d05b4424cea9916a988ca162d661d232148d0aa",
+    "bytes": 2238352
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_HeadLens_ORM.uasset",
+    "sha256": "af5027fafc30b2b354681a3f390c4f80b2a2e7c92196b9f8c9a2bf89143beca9",
+    "bytes": 1771439
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_HeatedGlass_BC.uasset",
+    "sha256": "6c89fc7b62ce7ffebb588cb276c2877f46532a6716d6ef1a981f4e4be3b67573",
+    "bytes": 3327304
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_HeatedGlass_FX.uasset",
+    "sha256": "491ea2a4a14ce05a1f060aad1ae18557cff168fe095037c4ffe0e0267f833f7d",
+    "bytes": 3744698
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_HeatedGlass_N.uasset",
+    "sha256": "80108e947508c931fe6081a981278ec6834bfa2d3bc43a257ff13f1ce64570d3",
+    "bytes": 2994204
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_HeatedGlass_ORM.uasset",
+    "sha256": "66fb0b9c1815739905883830de8f43a372fabe6d4b1767dacd9f95a81de173fb",
+    "bytes": 2397880
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_Midnight_BC.uasset",
+    "sha256": "eb38cc8aa59a2bcf3784ec327a852e39f9e566855215e9b039ec1615417619ca",
+    "bytes": 5412782
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_Midnight_FX.uasset",
+    "sha256": "9e175d7fff80a08e91aef5c72eb85e1791b39755eeb22d59ff25ed6328b119f0",
+    "bytes": 3275227
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_Midnight_N.uasset",
+    "sha256": "f2ead5ceb4472665ee24b1d5e9eb29b5942fac5060cdc36575d971e2e9c49485",
+    "bytes": 2791928
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_Midnight_ORM.uasset",
+    "sha256": "1f5c12c634d81a3f9262e76b17cc743c289ac3f84f771412d581ab16ea324a8b",
+    "bytes": 4514665
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_TailLens_BC.uasset",
+    "sha256": "cbdbeba7acec6df75c7a25c1410464765a505240ea5721f7324b0aaa02b7ce80",
+    "bytes": 3029570
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_TailLens_FX.uasset",
+    "sha256": "1399a4a6172b0d2232a810d578ca4e39739af0475f7c92d0317794ff75766773",
+    "bytes": 1223626
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_TailLens_N.uasset",
+    "sha256": "6696ba088c09322fc52725a6ddd8da5d93eb93062daf22195eab61604144795b",
+    "bytes": 3090780
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_TailLens_ORM.uasset",
+    "sha256": "474a0597d3d3e7fba0db1ff768e7a530c76f8074fa545b64af3045d4745443c7",
+    "bytes": 1914956
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_Windshield_BC.uasset",
+    "sha256": "8d38e422f45305ab6f096cd59f842a638f94fe9e6e16b6b3b5db080f255d9138",
+    "bytes": 2927924
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_Windshield_FX.uasset",
+    "sha256": "309361eff5f110f7e2ef2b7b803794d53b95dd4b6df11ea389725bba6a2fb853",
+    "bytes": 3413772
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_Windshield_N.uasset",
+    "sha256": "3ece665da4b7d4c29964203cc240759eedf9d3d6ece031edff13e6ada5da8db4",
+    "bytes": 3230204
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Auto/T_Auto_Windshield_ORM.uasset",
+    "sha256": "0a3d03bbe6e3b7567b5a858cd1db41b5ff581fcf7e737d2d344825aeb1150d20",
+    "bytes": 1969719
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Clay/Clay_Clod_BC.uasset",
+    "sha256": "e5fb18153eb954e24dec798156379f31eff3cdb803ce93cdbd3973728fa7a841",
+    "bytes": 1190523
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Clay/Clay_Clod_N.uasset",
+    "sha256": "e61e6709c5db6adb51721181449fec1cff5889d901a3945a066c99c09a18ef12",
+    "bytes": 1602499
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Clay/Clay_Clod_ORM.uasset",
+    "sha256": "b5511450105b769c1416bdd1dd500d542ac3bd0b91bd2d66995d2640ee1cff15",
+    "bytes": 1190452
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Coat/T_Coat_ArchClay_BC.uasset",
+    "sha256": "40f8d70fd6db61730ff9dd755f61208cb2d582dbf40b7e79086ddcbd7227a66d",
+    "bytes": 5961321
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Coat/T_Coat_ArchClay_N.uasset",
+    "sha256": "3e258e562121c1ebe81ae43b3b9dae02f265af45fc63ed2ccafd01f33fe39eea",
+    "bytes": 7479510
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Coat/T_Coat_ArchClay_ORM.uasset",
+    "sha256": "f0893b3ac48785efcb10498e5817b4a53e4df0bdac17955b0ce12dbd0e664618",
+    "bytes": 4254651
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Coat/T_Coat_PaintBeads_FX.uasset",
+    "sha256": "8bf5c954870307d2abf880d495ef6d242f3392fcfdc33b3a3541246e8c5a7195",
+    "bytes": 2447519
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Coat/T_Coat_PaintBeads_N.uasset",
+    "sha256": "e2626c14f2720fb3a1f3093dce4d9cca263dbf51b7b28267d74ffc5c454f8493",
+    "bytes": 3063970
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Jets/T_Jet_Clay_FX.uasset",
+    "sha256": "6295e2cda86b5ab26b9b9b7c1881d8d3eee520e71107bf490b0eb09f8f114eaf",
+    "bytes": 1524596
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Jets/T_Jet_Mud_FX.uasset",
+    "sha256": "d76c3ac2737add639b38058ccce49cfc5b1f4f5d0b18b37c3ed7114568285a20",
+    "bytes": 2662764
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Jets/T_Jet_Slush_FX.uasset",
+    "sha256": "a060d6ba51f35ebefa82dfed07eaad296d3ec77938ea5985761ae827d14a51e4",
+    "bytes": 2918175
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Jets/T_Jet_Water_FX.uasset",
+    "sha256": "deeea0b585c68809476ef2f07bdca659d125b2702d8caf883187e0011f7f3768",
+    "bytes": 1564005
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Particles/Drop_BC.uasset",
+    "sha256": "7d6c2a275af0049e906d9f8296ba736aeb621ce61fea84329e3c1734304bec51",
+    "bytes": 276248
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Particles/Drop_N.uasset",
+    "sha256": "e846c106fd40aecbce4acbc5aac46d074225db8847e419ed6926c83fd7405c6c",
+    "bytes": 158986
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Particles/Drop_ORM.uasset",
+    "sha256": "cd46090280cf270f2d1b842166b8d47eec1fb3f1268dde637eb2ffe181079489",
+    "bytes": 125106
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Particles/Mud_BC.uasset",
+    "sha256": "a976db9ae201c31190af7159a0756864e14133c22ed843802d98d1505a698d7b",
+    "bytes": 276604
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Particles/Mud_N.uasset",
+    "sha256": "b274770451f16399d777cf72c73836808793d0ba67f840e32ff9427fed95497e",
+    "bytes": 620841
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Particles/Mud_ORM.uasset",
+    "sha256": "a4f6af9f0d73755bcd1235930556ea7dfe526af9e478d785187d5c560cda423f",
+    "bytes": 285213
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Particles/Snow_BC.uasset",
+    "sha256": "64211c0f37fa74560d3c22532b757412201f001e379da18e910802d1ed2b692e",
+    "bytes": 281060
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Particles/Snow_N.uasset",
+    "sha256": "76ee714ba2efcab59cc4504aeaa2223beafa841e97b2172337d2f36440baa804",
+    "bytes": 479214
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Particles/Snow_ORM.uasset",
+    "sha256": "6b762c43ce82973d2c986123179770acfb844f224a8b48cae64f015c35c01904",
+    "bytes": 268465
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Rubber/Rubber_V_BC.uasset",
+    "sha256": "54c9fe91bd8a8767e33ab08eea60dd15113c77fabb5263b2b390fa0430828fd3",
+    "bytes": 4891982
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Rubber/Rubber_V_FX.uasset",
+    "sha256": "3814d58bd6c65426af24ce81cf2b95f5ad47839e371b4248ec0a0cb8f198e398",
+    "bytes": 8827113
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Rubber/Rubber_V_N.uasset",
+    "sha256": "e38275b6f0f752fcc49fb9bc3a17a7ad3bf7822a7657bc79657e652bc5bd3b38",
+    "bytes": 6010025
+  },
+  {
+    "path": "UE5.9/Content/ZiemosKiemai/Textures/Rubber/Rubber_V_ORM.uasset",
+    "sha256": "a2de7ce34345dfab8188f1c3331dfe7690714e2c29cb84ce228f6fc4162fdd09",
+    "bytes": 5167201
+  }
+]

@@ -1,6 +1,6 @@
 # Iš kadro į atskiras medžiagas
 
-Penki kadrai yra „ImageGen“ vizualiniai tikslai, sukurti pagal šešis pateiktus žaidimo vaizdus. Pirmi trys parodo tą patį kiemą skirtingu masteliu. Ketvirtame svarbiausias purvo perėjimas į vandenį, penktame – veidrodinis atspindys. Visi komponentai dedami ant savo paviršių. Šviesos, kontaktai ir atspindžiai kuriami scenoje.
+Aštuoni kadrai yra „ImageGen“ vizualiniai tikslai, sukurti pagal šešis pateiktus žaidimo vaizdus ir papildomą lašų fragmentą. Pirmi trys parodo tą patį kiemą skirtingu masteliu. Ketvirtame svarbiausias purvo perėjimas į vandenį, penktame – veidrodinis atspindys. Visi komponentai dedami ant savo paviršių. Šviesos, kontaktai ir atspindžiai kuriami scenoje.
 
 ## 01 · Vakaras garažų kieme
 
@@ -47,6 +47,44 @@ Ant `Snow_Powder` kloti `Snow_V`, po to `Transfer_Snow` su to paties rato faze. 
 ![Vakarėjantis miškas, beržai ir atspindys ežere](../Concepts/05_Ezeras.png)
 
 [Beržo žievė](../Textures/Painted/T_Painted_Birch_BC.png) skirta artimam kamienui. `Grass_Winter` maišoma su sniegu ant kranto. `T_WinterPeach` suteikia dangaus toną. Ramiam vandeniui naudok `Lake_Glass` ir scenoje apskaičiuojamą atspindį. `Lake_Breeze` ir `Water_Rain` skirti kitoms oro būsenoms. [Dangaus ir šviesos parametrai](Atmosphere.md)
+
+## 06 · Prie laiptinės
+
+![Judesio lankas, pavieniai lašai, šaltas kvėpavimas ir pado slydimas](../Concepts/06_Laiptine.png)
+
+- Įėjimui naudok `T_Block_Entry`, betono paviršiui `T_Block_Panel`, takeliui `T_Block_Walk`. Kryptingą oranžinę šviesą kurk scenoje. Už aktorių palik gerai įskaitomą sieną.
+- Virš rankos trumpam pasirodo `T_Action_Hook_FX`. Šalto oro gūsis yra `Breath`, švarko dulkės yra `Dust`. [Septyni judesio atlasai](Action.md).
+- Pavieniai tamsiai raudoni lašai yra `T_Flecks_Glance_FX` ir erdviniai `Drop` variantai. Kontaktui su aplinka naudok [atitinkamą paviršiaus žymę](Blood.md).
+- Slėgį po kulnu aprašo [pado žemėlapiai](Footprints.md). Artimiausio bato vandens lankas, bangos ir nuosėdos atitinka 03 kadrą.
+
+## 07 · Ties protektoriumi
+
+![Išspausti kraštai, plona plėvelė, molis ir purus sniegas](../Concepts/07_Protektorius.png)
+
+| Ką matai | Komponentai |
+|---|---|
+| Gumą, griovelius ir apkrovą | [Rubber_V arba Rubber_Block](Rubber.md) ir tos pačios šeimos [Clay, Tracks](Clay.md) |
+| Šoninį vandens lakštą bei plonas nutrūkstančias gijas | [Jet_Fan, Jet_Arc ir Jet_Thread](Jets.md) su T_Jet_Water_FX, T_Jet_Mud_FX |
+| Tamsius šlapius ir ochros gabalus | Mud_01…04 su Particles/Mud arba Clay_Clod, tankiam moliui Jet_Rope |
+| Baltus kampuotus trupinius | Snow_01…04, Ice_01…04, papildomi [SnowShear ir Powder](WeatherFX.md) |
+| Lašus ir tolimą miglą | Drop_01…04, WeatherFX/DropSpin ir WetMist |
+| Užtiškusią arką ir žymes nukritus | [Wheel ir Spray](Wheel.md), [Coat/ArchClay](Coat.md) |
+
+Priekinės ir galinės padangos prie skirtingų dangų gali elgtis skirtingai. [Visas sluoksnių eiliškumas ir pirmi centimetrai](Wheel.md) · [Medžiagų grafai](Shaders.md)
+
+## 08 · Šlapias E34
+
+![Mėlynas lakas, stiklo gijos, žibintai, šlapia guma ir purvini slenksčiai](../Concepts/08_E34.png)
+
+| Sritis | Medžiaga ir veiksmas |
+|---|---|
+| Stogas ir durys | `T_Auto_Midnight` su `T_Coat_PaintBeads`, o apačioje vietinė `ArchClay` ir `Salt`. Judantys šviesos ruožai ateina iš atspindžių |
+| Priekinis ir galinis langai | `T_Auto_Windshield`, `HeatedGlass`, vietiniai `GlassBeads`, `RainRills` ir `Wiper` |
+| Raudonos prizmės, posūkis ir priekinė optika | `TailLens`, `HeadLens` ir trys esami apšvietimo kanalai |
+| Ratlankiai, tarpinės, grotelės | `Alloy`, `Trim`, `Grille`. Išsaugok esamą formą |
+| Asfaltas ir dvi šlapios vėžės | `Asphalt_Thaw`, `Wet_V` arba `Wet_Block` ir to paties rašto `Clay_TransferAsphalt`. Galinės vėžės gali persidengti su priekinėmis |
+
+[Esami automobilio medžiagų lizdai](Car.md) · [Aštuonios detalės](Auto.md) · [Šešios dangos](Coat.md) · [UE medžiagų grafai](Shaders.md)
 
 ## Pagal kadrus sukurtos penkios spalvų tekstūros
 

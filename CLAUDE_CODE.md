@@ -1,6 +1,6 @@
 # „Project1995“ · užduotis „Claude Code“
 
-Dirbk su „Project1995“ per „Unreal Engine 5.9“ redaktorių. Tikslas yra pagerinti žiemos grafikos, paviršių ir vizualinės fizikos kokybę ir išlaikyti dabartinį anime piešinį. Pirmiausia atverk `Concepts/01_Kiemas.png` ir `Docs/Components.md`. Palygink su tikru žaidimo vaizdu. Tikrasis žaidimas lemia mastelį, objektų išdėstymą ir valdymą. Penki kadrai yra siekiamos kokybės nuorodos.
+Dirbk su „Project1995“ per „Unreal Engine 5.9“ redaktorių. Tikslas yra pagerinti žiemos grafikos, paviršių ir vizualinės fizikos kokybę ir išlaikyti dabartinį anime piešinį. Pirmiausia atverk `Concepts/08_E34.png`, `Concepts/07_Protektorius.png`, `Concepts/01_Kiemas.png` ir `Docs/Components.md`. Palygink su tikru žaidimo vaizdu. Tikrasis žaidimas lemia mastelį, objektų išdėstymą ir valdymą. Aštuoni kadrai yra siekiamos kokybės nuorodos.
 
 ## Darbo ribos
 
@@ -40,6 +40,16 @@ Išlaikyk žaidimo 1995 m. Lietuvos mikrorajoną. Dieną naudok pilkšvą dangų
 - Vartams skirk visą 3,072 × 2,304 m nominalų motyvą, pritaikytą išmatuotai angai. Varstomoms durims išskaidyk varčias pagal `Docs/Garages.md`. Palik esamas spynų sąveikas. Jei yra tikros 3D spynos, uždenk nupieštas. Gretimiems garažams stabiliai pagal pastato ID paskirstyk šešias spalvas, vienoje eilėje nekartok to paties numerio. Mūras turi tęstis per siūles, apdailos atlaso ketvirčiai turi likti atskiri. Daugiabučių modulius derink su esamų balkonų ir langų masteliu pagal `Docs/Blocks.md`.
 - Naudok `Snow_Powder`, `Snow_Pack`, `Slush`, `Mud_Churn`, `Mud_Pool`, `Asphalt_Dry`, `Asphalt_Thaw` ir `Grass_Winter`. Dangų ribas formuok tame pačiame pasaulio koordinačių lauke, kurį naudoja kontaktai. Triukšmas padeda paslėpti kartojimą. Juo neiškraipyk protektoriaus fazės. Maišyk pagal realų dangos storį, nuolydį ir drėgmę. Seklių balų kraštus apibrėžk aukščiu ir šlapio grunto kauke. Žr. `Docs/Materials.md`.
 
+## 2A. Kėbulas, stiklai ir žibintai
+
+Pirmą vaizdo bandymą daryk su tikru žaidimo automobiliu garažų kieme. Pasiek 08 kadro apšvietimo gylį ir 07 kadro detalumą ties kontaktu. Saugok tamsiai mėlynus plokštumų tonus, dailininko kontūrą ir pieštą dangaus juostą. Patikrink geometrijos normales, tangentus, UV ir atspindžius slenkant kamerai nuo žibinto iki priekinio sparno. Ant plokščio paviršiaus teisingo silueto neatkurs vien tekstūra. Jei kliudo geometrija, dokumentuok konkrečią vietą, o originalaus modelio nekeisk.
+
+1. Skaityk `Docs/Car.md`, `Auto.md`, `Coat.md`, `Rubber.md` ir `Shaders.md` iš Docs aplanko. Vadovaukis jame pateikta 16 UE 5.9 medžiagų grafų kėlimo tvarka. Kompiliuok atskirame projekte su tikru atvaizdavimu. Atidaryk po vieną grafą ir patikrink „Substrate“, normalių mėginius, tikslinį RHI, permatomumo rūšiavimą, abiejų pusių apšvietimą bei „Niagara Mesh Particles“. Vien importo patikros neužtenka.
+2. Patikrink faktiškai sukurtų `Kebulas`, `Kebulas_Durys`, `Kebulas_Salonas` medžiagų pakeitimus vykdymo metu. `SM_KA_Masina_*` lizdai skiriasi nuo `SM_P95_E34`. Pasilik `T_Masina1`, `MPC_Anime`, originalias tamsių dažų ir lempų kaukes. Į vietinius medžiagų variantus perkelk tik reikalingas grafų šakas. Palik `Purvas`, `Stabdo`, `Zibintai` bei esamus posūkius veikti, kai šie signalai jau prieinami. Nekeisk žibintų logikos.
+3. Kėbulo dažų srityje naudok `M_ZK_Lacquer` ir `M_ZK_WetPaint` pavyzdžius. Pasirink lako ir lietaus UV mastelį atskirai. Slenksčiams įmaišyk `ArchClay`, `Salt` ir `Wheel` tik pagal realų užterštumą. Lašus rišk prie skardos. Sukant kamerą turi judėti jų atspindžiai. Palik aiškų šviesos kritimą ant kapoto, stogo ir sparnų bei minkštą šešėlį po važiuokle. Šiltas ir šaltas apšvietimas turi veikti abu.
+4. Atskirai patikrink priekinį ir galinį langus, šildymo gijas, valytuvo lanką bei sroveles. KA stiklas gali būti nepermatomas. Jeigu už jo trūksta salono, išsaugok iliuziją esamame medžiagos modelyje. Ant lęšių prizmės matomos ir išjungus šviesas. Galiniam raudonam, baltam ir gintariniam segmentui naudok atskiras kaukes.
+5. `SM_KV_Ratas_*` turi po vieną lizdą. Pagal turimus UV ir rato vietinę ašį izoliuok ratlankį, padangos šoną bei protektorių. Ant gumos uždėk `Rubber_V` ar `Rubber_Block`, ant ratlankio vietoje taikyk `Alloy`. Pažymėk vieną bloką bandyme ir patikrink, ar jo įspaudas sukantis sutampa su vėžės faze.
+
 ## 3. Kontakto būsena ir išliekančios žymės
 
 Jei esami kontaktai prieinami, „Niagara“ dalelių atributuose arba esamuose vizualinių efektų buferiuose kiekvienam ratui ir kiekvienam batui turėk atskirą būseną. Laikyk paskutinį galiojantį kontaktą, normalę, atraminį objektą, dangų dalis, įspaudimo gylį, protektoriaus fazę, purvo atsargą M ir drėgmę W intervale [0,1]. Fizikos vienetus normalizuok į metrus ir sekundes. „Unreal“ pasaulio centimetrus konvertuok tik ties sąsaja. Žemės, įspaudo, vandens, purvo pernašos ir gumos sluoksniai turi būti nepriklausomi.
@@ -49,6 +59,10 @@ Jei esami kontaktai prieinami, „Niagara“ dalelių atributuose arba esamuose 
 - Mišriai dangai vienu kontaktu leisk palikti kelis sluoksnius. Lyjant, sningant ar džiūstant slopink jau paliktus sluoksnius pagal orą. Jau paliktų rudų žymių nekeisk vien dėl to, kad po kelių metrų nusiplovė batas ar padanga. Panaudok suspaudimo, purvo ir vandens atskiras kaukes. Venk neriboto „Decal Actor“ kūrimo kas kadrą.
 
 ## 4. Keturi ratai ir šoninis slydimas
+
+**Provėža turi prasidėti ties padanga iškart.** Pirmą apkrautą kontaktą atvaizduok jau tame pačiame atnaujinime. Imk apie 12 cm ilgio dalį iš 112 cm periodo. Tarp nuolatinių įrašų laikinu galu sujunk paskutinį įrašą su dabartine atrama. Paskui pakeisk jį galutine atkarpa, toje pačioje vietoje nekaupk dvigubo gylio. Sustabdyk pirmus tris kadrus ir patikrink tarpelį iš šono tiek lėtai riedant, tiek dideliu greičiu. Žr. `Docs/Wheel.md`.
+
+**Atskirk lipnų molį nuo purvo.** Esamą M skaidyk į M_purvas ir M_molis pagal tos pačios gruntą piešiančios kaukės reikšmę. Ribok sumą iki 1. Sniege išlaikyk gylį, o ant viršaus dėk atitinkamo svorio `Clay_TransferSnow` bei purvo žymę. Asfaltui naudok `Clay_TransferAsphalt`. Stipriai slystant perjunk į `Clay_Drift` ir atitinkamą `_Drift`. Perėjus iš minkštos dangos į kietą, M ir W neturi staiga tapti 0. Molį bala nuplauna lėčiau. Vietoje vienos bendros nykimo lygties kiekvienai frakcijai taikyk atskirus `Docs/Clay.md` koeficientus. Žemiau pateikta rudo purvo formulė nusako vieną frakciją. Bendro kiekio antrą kartą nenurašyk.
 
 Imk tikrą kiekvieno rato atramos tašką bei kryptį po fizikos žingsnio. Atsižvelk į vairuojamų ratų posūkį, kontaktinę apkrovą, ratų sukimąsi, slydimą išilgai ir skersai. Vieną juostą mėgink kas 5–8 cm pagal nuvažiuotą atstumą, tarp mėginių interpoliuok, posūkiuose tankink. Šuolio, persikėlimo, atramos praradimo ar transporto priemonės pakeitimo metu nutrauk juostą. Nepratęsk jos ore. Stovint su nesukamais ratais nieko neemituok. Prasisukus ratui vietoje leisk vietinį purvo išspaudimą ir purslus.
 
@@ -69,6 +83,12 @@ Imk tikrą kiekvieno rato atramos tašką bei kryptį po fizikos žingsnio. Atsi
 2. Nuplauto purvo kiekis yra `dm = M * (1 - exp(-k * q * dt))`. Pradėk nuo `k = 3/s`, ribok pagal gylį. Atimk dm tik iš panirusios pėdos ar rato, padidink W. Po vandeniu pasirodantis `T_Puddle_Silt` turi priklausyti nuo dm. Jo srovę nukreipk iš paskos, po truputį išsklaidyk ir palik dalį nuosėdų dugne. Stovinčioje baloje nevykdyk sauso grunto purvo paėmimo, jei nepasiektas dumblėtas dugnas. Švarus batas ar ratas sukelia bangas be naujo rudo debesies. Visų trijų atlasų 16 kadrų interpoliuok pagal `Docs/Puddles.md`. Nenaudok ciklo.
 3. Iš po ratų, bato krašto ir vandens vainiko skriejančias daleles realizuok su „Niagara Mesh Renderer“ ir `Meshes/{Snow,Mud,Ice,Drop}_01…04.obj`. Kiekvienai šeimai priskirk atitinkamas `Textures/Particles` medžiagas. Tai apšviečiami, besisukantys 3D kūnai. Nenaudok į kamerą pasuktų diskų, baltų kamuolių arba vienos plokštumos visam pliūpsniui. Sniegui skirk gausesnius lengvus trupinius, purvui sunkesnius tamsius gabalėlius, ledui aštresnes skeveldras, vandeniui mažus pagal greitį ištęstus lašus. Pagal importuotos geometrijos ribas nustatyk realų dydį. Daugumai dalelių pradėk nuo kelių milimetrų iki 3 cm, stambiausiems grumstams retkarčiais iki 7 cm.
 4. Greitį skaidyk į atramos normalę, judėjimą atgal ir šoninę dedamąją. Šoninį impulsą bei kiekį didink slystant, atsižvelk į rato apkrovą ir sukimosi greitį. Įjunk pasaulio gravitaciją, skirtingą oro pasipriešinimą, kampinį greitį, susidūrimą su danga bei kameros artumo slopinimą. Dideliems kontaktams naudok `Impact_Mud` arba `Impact_Snow` dėmę ant atramos. Nukritus lašui į balą sukurk mažesnę bangą. Ribok antrinių įvykių gylį ir skaičių. Efektas negali daugintis be galo.
+5. Artimame plane kaip 07 kadre suskaidyk purslą į plėvelę `Jet_Fan`, lanką `Jet_Arc`, atsiskiriančią `Jet_Thread` giją, klampią `Jet_Rope` srovę ir atskirus besisukančius lašus. Pagal `Docs/Jets.md` ir `Docs/Shaders.md` priskirk apšviestas medžiagas. Kraštų šviesumas turi reaguoti į kameros kryptį. Ploną vandens centrą palik permatomą. Moliui naudok `Clay_Clod`, sniegui `Snow` su silpna sklaida, ledą palik kampuotą. Per balą tiesiai važiuojantis automobilis išstumia vandenį į abi puses. Šonu slystant stumiamame krašte turi augti tankis, greitis ir išmesto grunto dalis. Nuo rato atsiskyrę kūnai juda pasaulyje.
+6. Smulkų purslą papildyk `WeatherFX` sekomis. Iš `Spray` pasirink po vieną pastovų variantą. `Wheel` žymei naudok realų nusileidimo kontaktą ant dangos arba kėbulo. Nuėmus visus plokščius akcentus artimo plano purslas turi išlaikyti tūrį. Atskirai nufilmuok kairį ir dešinį slydimą, balą, sausą kelkraštį bei švarų lėtą važiavimą.
+
+## 6A. Trumpa scena prie laiptinės
+
+Vadovaukis `Concepts/06_Laiptine.png`, `Docs/Action.md` ir `Docs/Blood.md`. Redaktoriuje išsiaiškink esamą `BP_KA_Smugis` bei `M_KA_Blyksnis` grandinę. Patikrink `Kraujas`, `Blokas`, `Seed`, `Dydis` ir ar žaidėjas su priešu nesukuria to paties kontakto du kartus. Be naujos kovos logikos pasinaudok jau gaunamu patvirtintu vizualiniu signalu. Blokui palik vieną trumpą pieštą akcentą. Ore praskriejęs judesys nepalieka kontakto dėmės. Tik patvirtintam atitinkamam poveikiui pridėk kelis vyno spalvos 3D lašus, ploną potėpį, nedidelę audinio dulkių arba iškvėpimo seką. Iš `Flecks` parink vieną seką. `Blood` dėmę ant pakopos ar sienos kurk pagal tikrą nusileidimo vietą ir paviršiaus normalę. Ant vertikalios sienos lašai teka žemyn, į sniegą susigeria, baloje praskysta. Patikrink „Receives Decals“ ir apribok projekcijos storį. Tame pačiame kadre gali matytis bato slydimas, purslai ir pado žymė. Išsaugok esamą žalos, kameros, garso ir laiko elgesį.
 
 ## 7. Dangus, medžiai, vanduo ir vaizdo apdorojimas
 
@@ -83,6 +103,9 @@ Užbaik bandymų kopijoje veikiančiais grafikos ištekliais ir pateik naujų fa
 
 | Bandymas | Matomas rezultatas |
 |---|---|
+| Šlapias E34 iš galo, kamera aplink automobilį | Ant lako slenka atspindys, išlieka tamsus anime tonas. Įjungus stabdžius ir atidarius duris veikia visi originalūs elementai |
+| Pirmi trys kadrai molyje, išvažiuojant ant sniego ir asfalto | Nėra tarpelio ties galine kontakto briauna, protektoriaus fazė tęstinė. Balos krašte išlieka drėgmė |
+| Prasilenkimas, blokas ir patvirtintas kontaktas prie laiptinės | Vienas poveikis vienam įvykiui, išliekančios žymės atitinka paviršių. Blokas nepalieka kraujo |
 | Purvas → sniegas → asfaltas | Abu ratų takai ir atskiri kontaktai posūkyje. Sniege reljefas ir purvas. Ant asfalto purvas palaipsniui retėja |
 | Purvas → bala → sausas kelias | Dumblas lieka vandenyje, už balos vandens takas tęsiasi ilgiau už nusiplovusį purvą |
 | Bėgimas per sniegą, purvą ir balą tik viena koja | Taisyklinga pėdų kaita, skirtingas batų užterštumas, natūralus vainikas, bangos ir šlapi pėdsakai |

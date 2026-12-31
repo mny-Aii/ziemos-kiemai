@@ -4,15 +4,15 @@
 
 [**Užduotis „Claude Code“**](CLAUDE_CODE.md) · [Kadrai ir jų komponentai](Docs/Components.md) · [Importas](Docs/Importas.md) · [Failų sąrašas](manifest.json)
 
-![Vakarėjantis garažų kiemas](Concepts/01_Kiemas.png)
+![Lietus ant mėlyno E34, molis ir plona vandens vėduoklė](Concepts/08_E34.png)
 
-Atskira grafikos biblioteka pagal šešis žaidimo vaizdus. **370 tekstūrų failų, 84 suderinti medžiagų rinkiniai, 16 dalelių modelių ir 5 vizualiniai tikslai.** Žaidimo kodas ir jo „Blueprint“ logika nepakeisti. Pėdsakų, purslų ir apšvietimo elgsena aprašyta užduotyje.
+Atskira grafikos biblioteka pagal šešis žaidimo vaizdus ir rato purslų fragmentą. **642 tekstūrų failai, iš jų 135 suderinti PBR rinkiniai, 20 erdvinių modelių, 16 „Unreal“ medžiagų grafų ir 8 koncepciniai kadrai.** Žaidimo kodas ir jo „Blueprint“ logika nepakeisti. Pėdsakų, purslų ir apšvietimo elgsena aprašyta užduotyje.
 
 ## Perduoti kūrėjui
 
-1. Atsisiųsk ir išskleisk visą rinkinį. Palik `Textures`, `Meshes`, `Docs`, `Preview`, `Concepts` ir `manifest.json` kartu.
+1. Atsisiųsk ir išskleisk visą rinkinį. Palik `UE5.9`, `Textures`, `Meshes`, `Docs`, `Preview`, `Concepts` ir `manifest.json` kartu.
 2. Vietinėje „Claude Code“ sesijoje nurodyk grafikos bibliotekos ir pilnos „Project1995“ darbo kopijos vietas. Duok užduotį iš [CLAUDE_CODE.md](CLAUDE_CODE.md).
-3. Palygink vaizdą su [penkiais kadrais](Docs/Components.md). Pradėk nuo garažų eilės, purvo perėjimo į sniegą ir vieno žingsnio baloje. Kiekvieną patvirtintą efektą patikrink iš kelių kameros kampų.
+3. Palygink vaizdą su [aštuoniais kadrais](Docs/Components.md). Pradėk nuo automobilio prie garažų, rato ant molio ir vieno žingsnio baloje. Kiekvieną patvirtintą efektą patikrink iš kelių kameros kampų.
 
 ## Rinkinio turinys
 
@@ -28,9 +28,35 @@ Atskira grafikos biblioteka pagal šešis žaidimo vaizdus. **370 tekstūrų fai
 | [Particles](Textures/Particles) | 24 | Sniegas, purvas, ledas, lašai ir 32 skirtingi smūgio pėdsakai |
 | [Water](Textures/Water) | 12 | Veidrodinis ežeras, vėjo bangos ir lietus |
 | [Atmosphere](Textures/Atmosphere) | 14 | Šešios 4K HDR panoramos, keturios šešėlių ir AO kaukės bei keturios LUT |
-| [Meshes](Meshes) | 16 OBJ | Keturi skirtingi kiekvienos rūšies uždari 3D dalelių tinklai |
+| [Auto](Docs/Auto.md) | 40 | Dažai, stiklai, žibintai, ratlankis, grotelės ir apdaila |
+| [Coat](Docs/Coat.md) | 30 | Lietaus lašai, srovelės, valytuvo zona, druska ir molis ant arkų |
+| [Rubber](Docs/Rubber.md) | 10 | Dviejų rūšių padangų protektoriai, atitinkantys įspaudus |
+| [Clay](Docs/Clay.md) | 44 | Šlapias molis, grumstai, guminio protektoriaus įspaudai, šoninis slydimas, pernaša |
+| [Jets](Docs/Jets.md) | 4 | Trūkinėjančios vandens, molio, purvo ir pliurzės čiurkšlių kaukės |
+| [WeatherFX](Docs/WeatherFX.md) | 6 | Šešios 16 kadrų šoninio išmetimo ir smulkių purslų sekos |
+| [Wheel](Docs/Wheel.md) | 40 | Aštuonios nusėdusių medžiagų žymės ant arkos, slenksčio ir kelio |
+| [Spray](Textures/Spray) | 4 | 64 nepriklausomi lašų, molio, purvo ir sniego raštai |
+| [Action](Docs/Action.md) | 7 | Judesio potėpiai, dulkės, šalto oro garai ir slydimas ant pakopos |
+| [Blood](Docs/Blood.md) | 80 | 16 kraujo dėmių ir nubėgimų rinkinių skirtingiems paviršiams |
+| [Flecks](Textures/Flecks) | 7 | Penkios 16 kadrų sekos ir 32 pavienės lašų bei dėmių formos |
+| [Meshes](Meshes) | 20 OBJ | 16 sniego, ledo, purvo bei vandens modelių ir 4 uždaros 3D čiurkšlių formos |
+| [UE 5.9](Docs/Shaders.md) | 16 grafų | Atidaromos automobilio ir dalelių medžiagos. Jų naudojamos tekstūros į 642 įskaičiuotos vieną kartą |
 
-## Medžiagų peržiūra
+## Automobilis ir slydimas
+
+[Žaidimo E34 medžiagų lizdai](Docs/Car.md) · [Medžiagų grafai](Docs/Shaders.md) · [Kontakto pradžia ir išmetimas](Docs/Wheel.md)
+
+![Momentas, kai iš po rato išlekia molis ir plona vandens srovė](Concepts/07_Protektorius.png)
+
+| Kėbulo ir optikos paviršiai | Lietus ir apnašos |
+|---|---|
+| ![Automobilio detalės](Preview/Auto.jpg) | ![Lakas, vanduo, druska ir molis](Preview/Coat.jpg) |
+| ![Protektoriai](Preview/Rubber.jpg) | ![Molis](Preview/Clay.jpg) |
+| ![3D čiurkšlės](Preview/Jets.jpg) | ![Sniego ir purvo smulkiosios dalelės](Preview/WeatherFX.jpg) |
+
+## Garažai ir daugiabučiai
+
+![Vakarėjantis garažų kiemas](Concepts/01_Kiemas.png)
 
 | [Garažai](Docs/Garages.md) | [Daugiabučiai](Docs/Blocks.md) |
 |---|---|
@@ -54,8 +80,14 @@ Atskira grafikos biblioteka pagal šešis žaidimo vaizdus. **370 tekstūrų fai
 
 ![Vandens paviršiaus ir purvo sluoksniai](Preview/Puddles.jpg)
 
+## Prie laiptinės
+
+[Smūgis ir blokas](Docs/Blood.md) · [Judesio ir kvėpavimo efektai](Docs/Action.md) · [Dėmės, lašai ir pernaša](Preview/Blood.jpg)
+
+![Artimas veiksmo kadras prie laiptinės](Concepts/06_Laiptine.png)
+
 ## Ką patikrinome
 
-UE 5.9 bandymų projekte importuota ir pakartotinai nuskaityta 370 tekstūrų. Atskirai importuota 16 OBJ modelių. Tikrinta failų struktūra, kontrolinės sumos, 16 bitų aukščio žemėlapiai, normalių ilgiai ir uždara objektų geometrija. Bandyta be atvaizdavimo. Tikro žaidimo scenoje medžiagų grafai ir kontaktų efektai dar nesujungti.
+UE 5.9 bandymų projekte importuota ir pakartotinai nuskaityta 642 tekstūros. Atskirai importuota 20 OBJ modelių. Atidaryti 16 medžiagų grafų, patikrinti 315 mazgų, 61 tekstūros nuoroda ir 87 išvadų jungtys. Tikrinta failų struktūra, kontrolinės sumos, 16 bitų aukščio žemėlapiai, normalių ilgiai ir uždara objektų geometrija. Bandyta be atvaizdavimo. Tikro žaidimo scenoje medžiagų grafai ir kontaktų efektai dar nesujungti.
 
-[„ImageGen“ užklausos](Docs/ImageGen.md) dokumentuoja penkis kadrus ir penkis iš jų atkurtus spalvų motyvus. [Kiemo](Preview/Kiemas.jpg), [sniego](Preview/Sniegas.jpg), [asfalto](Preview/Asfaltas.jpg) ir [ežero](Preview/Ezeras.jpg) techniniai pavyzdžiai gauti atskiroje „Godot“ bandymų scenoje. Jie rodo dalį tekstūrų ant 3D geometrijos. Nei šie pavyzdžiai, nei koncepcijų kadrai nėra „Project1995“ žaidimo ekrano vaizdai.
+[„ImageGen“ užklausos](Docs/ImageGen.md) dokumentuoja aštuonis kadrus ir penkis iš jų atkurtus spalvų motyvus. [Kiemo](Preview/Kiemas.jpg), [sniego](Preview/Sniegas.jpg), [asfalto](Preview/Asfaltas.jpg) ir [ežero](Preview/Ezeras.jpg) techniniai pavyzdžiai gauti atskiroje „Godot“ bandymų scenoje. Jie rodo dalį tekstūrų ant 3D geometrijos. Nei šie pavyzdžiai, nei koncepcijų kadrai nėra „Project1995“ žaidimo ekrano vaizdai.
