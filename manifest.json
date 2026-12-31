@@ -127,6 +127,1086 @@
       "sha256": "4c18fdc30b754305f87db9a9f348b4e68c2134177f563ebe1e7ed072933edcf3"
     },
     {
+      "path": "Textures/Blocks/T_Block_Entry_BC.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2405229,
+      "sha256": "7559d00e1e6a798b2b78ed710ac311213467b22c07c4a2035b50df4cca222727"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Entry_H.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 3203874,
+      "sha256": "7ae41a66cdd302a6e2dd94dad037310869a9727f2ac62a8d280d278bd0acee36"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Entry_N.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 1818502,
+      "sha256": "6ec01c65c1c18d97ab7568aadd42a3c3e8e2aa4fd887df03491d4ba30eb1f103"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Entry_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 2360961,
+      "sha256": "ab3b979a4cfffe5285ed3c9781f0cb366515c7896579b4b71769f471a355a0c9"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Loggia_BC.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2753059,
+      "sha256": "826ea6f50d1834b4dee48b6daee9145045f3c8e2e6d7cf82c74638b545c9b0b2"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Loggia_H.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 4063993,
+      "sha256": "e8193dfc5c9971fea463ea66a03f875543be6b587656ae01884d700f08753d2a"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Loggia_N.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 1957870,
+      "sha256": "925cbe29854dae6c0875f97d627bd8dcdbe569fa61aa5b141350865a11835e38"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Loggia_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 2321563,
+      "sha256": "f226d8235e2627949f6c7c7a39e9e833c2e8fd0fa610a16f10e38bca6b475f08"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Panel_BC.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 5440216,
+      "sha256": "2e4926b67e14e769dcb074a779ae148b92fcc90b6ffc5b9b2454001e080e51cf"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Panel_H.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 6619218,
+      "sha256": "8f2d06f03d52c5afffb502d58a4b30e6045417b54b738f7a05b79e89a033ba66"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Panel_N.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 5569029,
+      "sha256": "d6b35a3722ccfc0af0ea0418db6ff94ca414791e91ef5f673d72d65a11880c8f"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Panel_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 4341575,
+      "sha256": "1589b8dac5b04b097f5356d27602ecebe959350f76542b4759eaaecf185a11e7"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Seafoam_BC.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 3095569,
+      "sha256": "58e8ea4ba614f5ce2c2329a7fd0fb98e41628d5dbd52b94ab16b8ea1e551e2b2"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Seafoam_H.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 4144995,
+      "sha256": "31b02334832ca2d097c42d97b8f1f3bfc5e401001376c22ae347b128fbf2cc63"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Seafoam_N.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 2110774,
+      "sha256": "a2a3a77c4cb59e00efd8af85b56fa2288b9fc8dd4cc4def1ef2e7d3bb8ae7619"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Seafoam_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 2426557,
+      "sha256": "4361447544ab2b0984bf03ef461669a1be76e79aee3acceb6c7fdab7bf738092"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Walk_BC.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 5162171,
+      "sha256": "303233e3f8a391bc20245a6171b6745cc879154fadb9c2ed731835d1a4c11b95"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Walk_H.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 6664957,
+      "sha256": "27625987961fd594d2949ced1dcb5f940f091a2ee6eaa611226068c12f2b2abe"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Walk_N.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 6556888,
+      "sha256": "8c329a44bad02df5661e8e50af898fa18dbdce883387f8d1b2749f8182cb10dd"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Walk_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 4415271,
+      "sha256": "acfa43a0c70c64cc87bc7305d73a44ce4149f68c598cfd095dd186ae812bcbb5"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Window_BC.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2524054,
+      "sha256": "31489931f9f13089a1f8adb0f207e0c2660f8b81a154174ce48b20a7faa894e2"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Window_H.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 1640412,
+      "sha256": "97ed3ea3acd3fc8cbfaff7e90f43b1f7fe1afda5ca3c9b41d1ea5b199b55b68b"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Window_N.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 870809,
+      "sha256": "10bfe7ab581ad8982af6ae96e941f2bc654aff7f5e0886b7ad211940bd6126c0"
+    },
+    {
+      "path": "Textures/Blocks/T_Block_Window_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 1941098,
+      "sha256": "2560e356ce9435408014c8adb1df74ff3f80a8182022204dd261eeee0998ca63"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Mud_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 664903,
+      "sha256": "3b4c8178cd2ba1d4a94d77a168e2cd36b4cbb7b2cd549eed38c6df2b8bc3ef86"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Mud_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 449955,
+      "sha256": "b13974f33d856e5caba0cb4993142da0c794d2dfba1744e9253c99e91fe225a7"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Mud_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 609638,
+      "sha256": "e2013fe6703bb81841c888ff0fd042cdbff77e5f89be727dd9eb264e559e75b9"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Mud_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 354801,
+      "sha256": "2327d69d8aea8212d920bb68c941710f679d5d3294f4fd32d914fd339273ec5b"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Slush_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 796433,
+      "sha256": "a5b3543f35ed772343eded083545d7aea7386a45c3c4dd3728a374583924eed9"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Slush_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 439853,
+      "sha256": "e9498602801b9f29231e5d8d08b172b33910138fe168ec8914e93816bf36f8e0"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Slush_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 595853,
+      "sha256": "b73949d629f0dee666488e2f6ec0ad2b7aaf24235c61971273bd46763b6ec2af"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Slush_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 346622,
+      "sha256": "30491b6255332314879cd4a9f15efabbb563c1f2adcac14f921a041c7fe319cb"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Snow_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 672823,
+      "sha256": "f5f7d7e02b2537977c11b033ece9ba5be6554e4d13da64e19a6f7af222277ef2"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Snow_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 455173,
+      "sha256": "0f36e5a3374073d800f86528f2078c7d96b80549506275487e8d57b6b6e7688a"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Snow_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 618840,
+      "sha256": "31314f6ddc1f2cc7ecb3c6bac44c04333b79e26285a0c448aaa3a37a0eaff40b"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Snow_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 364528,
+      "sha256": "8567b394c755b023f6e819f8717d65efd1b7312529c3f9395e95b1122b28954d"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_TransferAsphalt_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 960725,
+      "sha256": "99956a14836315742ddf5d1a64a7f5499a55baaa4a99a612bd81e1c0e861e57e"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_TransferAsphalt_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 323669,
+      "sha256": "649353f7566a29f279bc4980d9dfc5d9ca3d3ecf2246784f42df139d221893b1"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_TransferAsphalt_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 489716,
+      "sha256": "302da3dd6909febaf46e0feafbfaeefdc47f67c40089dc3755888ce9369840f5"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_TransferAsphalt_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 262308,
+      "sha256": "01589bebd21daa2c1a64bfe42eadd9cf2f2e44333d460c5ec47e39a722918dff"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_TransferSnow_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 969353,
+      "sha256": "9a9fa68f889373117b1d41699c3958834c278aa8d635e568886b59c18c6a1bb2"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_TransferSnow_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 318707,
+      "sha256": "8e1aa2fbad9626c5ae5b47552a8bb5d1c78c639a83b10fcb91588e868a329fd9"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_TransferSnow_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 484300,
+      "sha256": "dffa322a21019d773b8423f91b8e4a59993e51966518eb324097d43693482f7f"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_TransferSnow_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 257758,
+      "sha256": "4d0232fe7c1e748c6ded203bcb69d2a7803ddc5adec117e4a044766bb3597651"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Wet_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 851289,
+      "sha256": "cf1527ad949450c0c1066d5f9686703e13b2650ff7c29202a03a6d12f367760c"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Wet_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 239554,
+      "sha256": "71a6785619af9ceaaa7942d673ba1ed3dfaa03d102d667e211d3aa9b0b6b754d"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Wet_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 307290,
+      "sha256": "65e51ec2399ef2f58d7bfdef0f38b8a7bdd5adbe98b7f10c2868abc32bffdb74"
+    },
+    {
+      "path": "Textures/Footprints/Boot_L_Wet_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 228628,
+      "sha256": "ebc5bc5e8f26c5024d85219e39784ef805fbe6a9032b6dc32f17bc5ea181fe5c"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Mud_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 667623,
+      "sha256": "4a4a746c59dad5063a4d03a834a0978fa5fe5099381b1114ce78cba110661c04"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Mud_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 446936,
+      "sha256": "e9ccf66de47b439e282cbf7c1218bdb46902f43e470a4fbe8f6b49792dcb57f2"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Mud_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 608017,
+      "sha256": "e31b5a2b18b25a7f465d67727113205c108b9d24432dc6a3aecad06dcd61b325"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Mud_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 353824,
+      "sha256": "6d771722395603cbad5681a860456ebb8a12736be41a15f8d120fd3d93dcea7d"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Slush_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 790451,
+      "sha256": "8f212ef7dc8a804677900648322ad7209a33b60bdaa001e00cb56f909ff8d9eb"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Slush_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 431894,
+      "sha256": "7ae3c547f412fede59d641865660b84ed99e252ce559b3622f8db88ea4c824c2"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Slush_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 588399,
+      "sha256": "0c975cef62227e915a5d9b4454525b76adc3dc5da01434594e9da762c7b04010"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Slush_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 340505,
+      "sha256": "1787de9e231746843b1045013457262584b53dbc8852a7021fded2a9c0bdb248"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Snow_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 667781,
+      "sha256": "44c34c79e0c211cba21677ca9b71a6f1318f93611f8dd1cab747e68d3906a562"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Snow_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 454505,
+      "sha256": "a1e3c09bb1d30c81c66c64a5ca089caa15bde1d47d4574004f661bbaf368e3ba"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Snow_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 620805,
+      "sha256": "206f086e46e531b6ae99668dc0b3ec977b6b1f5a61335661da76e1368d2e01ba"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Snow_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 363600,
+      "sha256": "3e651f953a8fe44892fde929871a173e072426534a0406397d0b623305067ee7"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_TransferAsphalt_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 956774,
+      "sha256": "3f9bafab8cc6f317ecff4825c317e34752f9b1920f936426a45d193d49628922"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_TransferAsphalt_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 318496,
+      "sha256": "bf7c321787e4fb248ed93dca6c210c23d3329e0a2fd4f97abf0362dc954077ce"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_TransferAsphalt_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 485725,
+      "sha256": "06ad3f82fb21397c154976b4f9070bf35af8fec6936efdbb990f3c62f0f770f7"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_TransferAsphalt_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 259406,
+      "sha256": "094a82809a30136b4abe99404db3947a1abccd0cf18e9a39eb5f097c44e2d3fd"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_TransferSnow_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 968224,
+      "sha256": "3585e0794e11aa8ca6d67b02d5fd698695494a66e447c16c09489536ebe57936"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_TransferSnow_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 316310,
+      "sha256": "36f296bcc0e72b4c2930de2287e3abcc218d390adaff23c1d09b068716932f64"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_TransferSnow_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 481354,
+      "sha256": "6e9bbb7bae72899b8c1c21f0b1d09353a1a437bf5ddeaf0ff95683d1049946dd"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_TransferSnow_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 255001,
+      "sha256": "07a2305b8840f72edca6ba222a193156b4ca0e7a92f61e9120e33c80d356fdd6"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Wet_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 830120,
+      "sha256": "f584655f2e204e857704e0dc73d80efc6f8b784f3f830246f9dde0e182b56a9a"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Wet_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 242969,
+      "sha256": "4cebb1dcfe4de4fa4b3591eff4022d4f57bbe095f5d34e7226f48f14bed55949"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Wet_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 307878,
+      "sha256": "d668f294f9976c8387f72cf5dcff2ec45e20651eaa9bc9b8324ba0bd8090a130"
+    },
+    {
+      "path": "Textures/Footprints/Boot_R_Wet_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 230236,
+      "sha256": "b410e3d18def227038b22c3c5be9c0619b5053d12834a2534d58f9b4718cace0"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Mud_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 648634,
+      "sha256": "de7d9e0775275313f1a5e0287a216b69ad32897d45722a3d0d23f2111a80fb3e"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Mud_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 395395,
+      "sha256": "10b2bc8a940c1412cfb30bfd3a3fe027cfeaf42a296786f38a3ab3c9d9635887"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Mud_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 541585,
+      "sha256": "f98316f1082c1b6f551ceeb2e5e23ea8f7eede0fe07e65ed79dfde259064f41c"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Mud_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 313819,
+      "sha256": "4db4b582c473a30c3019cd554d2ed9c1eb41bdb6804bf398ec0873343ee96550"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Slush_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 803896,
+      "sha256": "89a07a5f2b0dc8c4548fee8fa599938440864a5297c2b89b9584f04e92d5a00a"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Slush_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 383782,
+      "sha256": "9f8896c793c618ca0bfbe512de8f0fb2d83f238b33540a584de8f82e1d02109a"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Slush_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 524017,
+      "sha256": "f8d3728cd42cb2113bbd091ce1b1e974649c81fe12cd46cf1872f1b4e456c822"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Slush_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 304530,
+      "sha256": "d83fc4f0420eb03edf6c5cb6edb8925325a6e2bed88d9008aee57bd426e56566"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Snow_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 648163,
+      "sha256": "f97894864997c55007e0afed1e39da9aa9d4167257f0ecb33716906e5e0ccf76"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Snow_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 397252,
+      "sha256": "472e4f8938e33609a62c13b8c5bb1c2d42ee30cf21ce1780a116e93537af1522"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Snow_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 544966,
+      "sha256": "45069ae7f16d3cddbb8a5ca78a2bdfb1840c582ccfdf78cb2c04d5f536e0ed28"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Snow_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 320921,
+      "sha256": "d07d095ced31c5e1dad0e3b4f4d0e514ab50c1675515dea5f7514217d79ebf49"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_TransferAsphalt_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 930903,
+      "sha256": "69678e18ccc03e6d26806013b6f72f2a33566ec5342594ca30c1a9394a3d9462"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_TransferAsphalt_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 276553,
+      "sha256": "e87b7d581458da041af8ae69bc903fe11ad36ca72e7d50994febf07c9074ab60"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_TransferAsphalt_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 438431,
+      "sha256": "3869e96a7afec6c789ddb76a5fb2755ae5604970d989353853bc1b18fe9185ab"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_TransferAsphalt_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 223074,
+      "sha256": "942fccc88141d03290fab83ed0377b823f82b944323cfaa686071a9c2456ca15"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_TransferSnow_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 945125,
+      "sha256": "7466147fc8ca771fcca1f7721cde6941b9ffb2e49a76eea6614fbe551155e7b7"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_TransferSnow_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 277009,
+      "sha256": "eb6dbdde326e7c5529821d49e0ed8eb67abed27b920d091da43a75cc1dd550af"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_TransferSnow_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 436649,
+      "sha256": "d9f82777a26f1c95a7514a2d8ddda75c0641efb2f3894f427a307496f091fb21"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_TransferSnow_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 224306,
+      "sha256": "dc9c1b2d3d3c162277da9be4c6a6f762f84650348cb3a1a4afe567ba36863a02"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Wet_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 818260,
+      "sha256": "dda220bb4cc7ee7d0977996668b49f0bf4f73ec5c6c5975a4c6cc3c063d7fef7"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Wet_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 219332,
+      "sha256": "e017d62c6d1273845a9a267a46620155008127625b258610cdd09380a5ffdc49"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Wet_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 288449,
+      "sha256": "67397f536063e482e74ee7d91b87203ecdf354f8525fa6844d3eb9de49ec1202"
+    },
+    {
+      "path": "Textures/Footprints/Runner_L_Wet_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 202704,
+      "sha256": "fdd3442e8c9089d2d08b02842b470e0d5a624bf33b7621b914ed34a72c3a4447"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Mud_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 656829,
+      "sha256": "a9d503d124a843543778b1cbe0fed8c14c8aa4dccd6665096a31d1708c52c9e3"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Mud_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 389678,
+      "sha256": "95e1ba71bbfd8fc2c7af090d86a57bb0ac2c722c9a5fa400b727d681f199ffb4"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Mud_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 534888,
+      "sha256": "91594c90c02e468f3ab9de19a02938b34236b92e515c83bf6914bed7b6084f03"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Mud_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 309105,
+      "sha256": "6f2a7980a1ae55eec551ff999aa419db7e3e4df11b8aefcad7a0d1874bd24710"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Slush_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 805680,
+      "sha256": "ee9710689ad13f78fe79ab61e53e5a141204f6e4b04b7b7455635a8ba9a156f6"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Slush_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 380269,
+      "sha256": "4b2c233931d92963fb0c468858ae93e409f6047498b649f138b302f213235821"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Slush_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 517496,
+      "sha256": "59c0ebccaea84d6c8684b055db898f260242e1e92842eb1369ee4ac112899345"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Slush_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 301438,
+      "sha256": "2ff3f424432320b13c678f6353b9205d5425e8f080f923425e5318ce8e1dc7d2"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Snow_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 654431,
+      "sha256": "659428156f4825b9afb344c947f27b83e14d52ad4ee142e762265096334d1c55"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Snow_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 392556,
+      "sha256": "bde209603e4ae234f4daf8476080f7a493520ddc05c230270b591625f8803a15"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Snow_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 539743,
+      "sha256": "8260cd32a4cf9b2835a1582a9dadccf2b601f17230866fb7f2adf341741b0ba8"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Snow_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 319010,
+      "sha256": "f93087b1f687d1476cc91363ccbedaf15606284673f6c7fc50af4468010858b8"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_TransferAsphalt_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 929703,
+      "sha256": "12646e017b884b2b4f5c82ef1deb54b140aab2fdcbbba309cdf2bec2d3e041e6"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_TransferAsphalt_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 275492,
+      "sha256": "5494ac5f22bce3f1d0bee85f79ca63c696dd9af35a7ba44be42101c5ed609589"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_TransferAsphalt_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 433243,
+      "sha256": "84f0752845eec27d3892b94ceca480b879abc0ba2175267573d313119381f496"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_TransferAsphalt_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 222918,
+      "sha256": "558e915c286215fd25f9439ee5336450cc3b210dbdd859bce842284a2a45c7ba"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_TransferSnow_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 945666,
+      "sha256": "f17195920a045e3cb59e4dcda4690cac8ea5e1de5acc3ed7366e268361f5f46a"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_TransferSnow_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 278681,
+      "sha256": "97735c570b7a5982e55ea466cda9a9183598a8881cdf15b096c6b251a6eca1bf"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_TransferSnow_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 440192,
+      "sha256": "24e796f3c5cb268ec2eddc592d36effb8c3f756be6a0042c8614e776cccb621f"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_TransferSnow_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 224593,
+      "sha256": "6e18e0f7f7981c2a1b616c73e085874fb9b29a1834f2b3608d164dcb9b689c1e"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Wet_BC.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 815567,
+      "sha256": "07f660cbc62f674b1b145fe5dbe6b7a5ca55520da7f3c9cf2a9c04bad9ad7821"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Wet_H.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 222472,
+      "sha256": "9949ffeb89af9d490cd9f81a3107ee38c17793f541a294fe862daafd1a9b886b"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Wet_N.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 290671,
+      "sha256": "c1c826e3136c116d4f2854250cbca35e9740d3fb1b1a567dab05ca1d6bdca562"
+    },
+    {
+      "path": "Textures/Footprints/Runner_R_Wet_ORM.png",
+      "width": 512,
+      "height": 1024,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 204497,
+      "sha256": "7b8c883f6ab75045dcb3d76c06146aa970b2897c8806b8cec7863c18ab4e54dd"
+    },
+    {
       "path": "Textures/Garages/T_Brick_Apricot_BC.png",
       "width": 2048,
       "height": 2048,
@@ -856,6 +1936,231 @@
       "sha256": "0ef501507c6a1171ea6d3fc5e4cdd8c5f257ff39173c693df6b0a578add5e41e"
     },
     {
+      "path": "Textures/Painted/T_Painted_Birch_BC.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2695426,
+      "sha256": "7b3a140caac925e886ac4391c103c6e3bea117d6c3eefacc0e40516c8d49465a"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Birch_FX.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 2114910,
+      "sha256": "e025e5fa6a93b523bff4c9f3c3f584b7434e06d0c712ae93cd9450a4bd4431f0"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Birch_H.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 2602496,
+      "sha256": "5f3f14370ad05efa0faee242849ef282560a510d57f1e67ff673cf752682b913"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Birch_N.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 2216295,
+      "sha256": "f4efee8f5a3edcbb98a43962c6febea2ef4d4c88d8a68a6a748459f92912e4cf"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Birch_ORM.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 1240218,
+      "sha256": "a8c1e25875f5ce7c5ccaff007fb8a02bc860ee8557f5086814e706a078c2033f"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Brick_BC.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2288624,
+      "sha256": "41fa668bdcb08a7e841b8379a0cfda47fc90e373ede718edc7a3ff6179511915"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Brick_FX.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 1159763,
+      "sha256": "dda9d6d7986efdac295a6f8b7901a96242df5cf4751c31ad5a83b9f967a2d62a"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Brick_H.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 2341859,
+      "sha256": "a6d14255c3465d24550ebcb7ce88f9515b84f75c4c4c0a907f56e95d81e78ba4"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Brick_N.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 1285947,
+      "sha256": "53f37a3a6dab2c0b5a6294722d571a3d7313f0c418f6cadcfd3211d64ad5a078"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Brick_ORM.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 842526,
+      "sha256": "e4a68f1e272c8185ff70bf203b71f6f9751e4593edb58e39fcd9784477f30070"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Gate_BC.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2363096,
+      "sha256": "db7229d65e4fa327ffd09798b56367035a2b5a851f8b74fb7c879dd91cff4c14"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Gate_FX.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 264122,
+      "sha256": "650bd65caa41cdc0aaeef36b67de4fcda78e07309039c8096c25c218cd88677d"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Gate_H.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 1921171,
+      "sha256": "c7008d87fae91f35c3e4851c138349ffb52d0f2688fc07b65ffb9f40f4a7ef61"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Gate_N.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 896927,
+      "sha256": "ecc00e0dea98fdb4b3d1e77f4801a9dc567963c710874e985bcb0fcdfa8b8c7a"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Gate_ORM.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 375414,
+      "sha256": "fa6eb720bac890c3f36dc546336a98a6696445818cbc680cbfacf64d9b5b4623"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Loggia_BC.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2945441,
+      "sha256": "6494982721588cd9af23b51fb142c39eead027c24f2ebfbe3bbbb1d41efa3c81"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Loggia_FX.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 58465,
+      "sha256": "25909f33e9f6fed8f40c2109a8f8f342e136442f094d8e28f9a74c0bb0af4a4e"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Loggia_H.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 1904928,
+      "sha256": "74a53887f8a52097f79a36a5db1749b17e0cc28ab22c0335e15eaa63526d58b3"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Loggia_N.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 1236827,
+      "sha256": "458b0396ee2c6a8ba42a15c5a88701ab87d9b3a7190b254fc9e88322a61d7bea"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Loggia_ORM.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 427265,
+      "sha256": "bea8822e6a43baa733a9534fcff3cbbf02663a6c451c7b19a9acd0f04c671fff"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Salt_BC.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2773416,
+      "sha256": "2ca8803b3e89e505e9a10fa90d99f4237209afebd20508f43f843fcfd328b44b"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Salt_FX.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 387062,
+      "sha256": "642c63aad7fa4e03b4ddb7edabeec0f57bd17e48fd0adeb84ed1acc7481a2e22"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Salt_H.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 2615121,
+      "sha256": "85277bb3ebc335725ee937e72bb57bb9b0bf6254615556ace8490a8d0eebf686"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Salt_N.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 1798950,
+      "sha256": "f9f6e8a6a3008de737fc5bfd078a44b082a9c75f721f22311d97c41e52ead6f6"
+    },
+    {
+      "path": "Textures/Painted/T_Painted_Salt_ORM.png",
+      "width": 1254,
+      "height": 1254,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 1293644,
+      "sha256": "b3f388ad796617f4418652e133d340c0a46e03851f2826feda27d09772a8a014"
+    },
+    {
       "path": "Textures/Particles/Drop_BC.png",
       "width": 512,
       "height": 512,
@@ -1070,6 +2375,141 @@
       "format": "linear data 8bit",
       "bytes": 258722,
       "sha256": "b6a968abc9977195347adcafad835d9d8ca1f011b8ec5bfa5279e20b170123d9"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Crown_BC.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 1868720,
+      "sha256": "3d009c81d57d3da3f836b178e77e2a38b0e0090b458b496e27f3c17fc14b40df"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Crown_FX.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 1373075,
+      "sha256": "d771dbe94acc08dd76f95d595666fb1e4805ad41434de8f7bdcefbf904c83674"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Crown_H.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 1974580,
+      "sha256": "96e5d4b36d6a2b8c7f06afcfa2dc32fc3f4d11a5672cb669677bee00f94cf5ac"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Crown_N.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 2326511,
+      "sha256": "b126ea0db4b09a9328ebef9c87c231b7234ff2d1194f0f911159f940a1dbcfa3"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Crown_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 916167,
+      "sha256": "85c6535aabe61bf3481f931bc598c0dac815bb844a70fd06efd943ed2355a12d"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Ripple_BC.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2247028,
+      "sha256": "4f96d89789ea6f2ae5b74229e45f380c480a12cc086fb42902577c5be30086f1"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Ripple_FX.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 684999,
+      "sha256": "294948749d52ceca5779c7a7a4d3b9ff1b2728ed02109721e796f95f9b5c47e7"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Ripple_H.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 1407371,
+      "sha256": "e42c0dd24c6df323535e755678750a6e8f6f42faa51198f6ddd38791ce3a192a"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Ripple_N.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 718183,
+      "sha256": "7fcdffb5b3272990ddc3cfde9f8f131e245db537a24c7a4551e2ff674f0bab82"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Ripple_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 322440,
+      "sha256": "c6c6c58a4b1550ca5bd21f7f1fdd282c3f33e837a7e8482037b37901512f6356"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Silt_BC.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 5989817,
+      "sha256": "b46bd6303923ea2c079d2ef976221d97f6b47aeba8a108ebb46d69b63e519347"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Silt_FX.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 2261135,
+      "sha256": "5560f50e3fa5c9ff1307ef54c9c34064672421d61d0be60550737beb8c5c9cc8"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Silt_H.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 2743530,
+      "sha256": "8310ff254d7c89d3221b8b5a5b1c0d070de665ec36e344b8f93af384f8b430ed"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Silt_N.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 1134768,
+      "sha256": "a37365046eb6fd4b0a1332454a5480f3aa6d5373f3c56f5e808af2deb5924376"
+    },
+    {
+      "path": "Textures/Puddles/T_Puddle_Silt_ORM.png",
+      "width": 2048,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 799078,
+      "sha256": "f57920ac164692551e0edb02609348bd67f5009038e1032507db69dc235b6d07"
     },
     {
       "path": "Textures/Tracks/Drift_Mud_BC.png",
@@ -1646,6 +3086,141 @@
       "format": "linear data 8bit",
       "bytes": 1217069,
       "sha256": "4e2d31b33226e8dda60df18b7a3a82983b1b9b5e3c3c65bd36c68266a28d45f7"
+    },
+    {
+      "path": "Textures/Tracks/Wet_Block_BC.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2592998,
+      "sha256": "957ecf5e40f03a1e2618fe86fe5614110e08b484eaddf384fe45dcf5cc20bcdc"
+    },
+    {
+      "path": "Textures/Tracks/Wet_Block_FX.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 1596686,
+      "sha256": "45b5edf17e95d9cfd59e252abab816882c0424305a9fa0bbb29d2d0e514ea9f4"
+    },
+    {
+      "path": "Textures/Tracks/Wet_Block_H.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 653343,
+      "sha256": "ef818d7d2b132ef07aa880df7bc04aec4d7fcee1990aef5a797cf31ad38928d5"
+    },
+    {
+      "path": "Textures/Tracks/Wet_Block_N.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 811540,
+      "sha256": "cad08b55edf5bee00eab477c5125c841d8d7a2d253c5ac3ed0c6563b5e41c9ba"
+    },
+    {
+      "path": "Textures/Tracks/Wet_Block_ORM.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 889849,
+      "sha256": "1eff1178ef1a7faec9b2c6c0635888d9dd1a7ffdfe4830ed2fedf4fa34de8374"
+    },
+    {
+      "path": "Textures/Tracks/Wet_Drift_BC.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2605334,
+      "sha256": "9a32fec7ab7241494c34e3bc89f3a7c51716dfffa285a227f1439b7eed1c4c7a"
+    },
+    {
+      "path": "Textures/Tracks/Wet_Drift_FX.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 1557665,
+      "sha256": "e32cac778733b1fd403cb20b7cfb533d6ad5228a6f1488e3ca43e7fb17186853"
+    },
+    {
+      "path": "Textures/Tracks/Wet_Drift_H.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 684910,
+      "sha256": "5970dd63f0daa7670b240203333180a53f6e7d8fbdeead23d33d4f246425c2fa"
+    },
+    {
+      "path": "Textures/Tracks/Wet_Drift_N.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 848019,
+      "sha256": "072e50c16f8fa96a837291dec1a5cfe6df065173e3fdda6a610feb148cf9dc64"
+    },
+    {
+      "path": "Textures/Tracks/Wet_Drift_ORM.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 861749,
+      "sha256": "cd363a0dae569cf54e63c56603c610d1f2a60b1c73447d5573c4ae4941b6e09d"
+    },
+    {
+      "path": "Textures/Tracks/Wet_V_BC.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "BC",
+      "format": "sRGB 8bit",
+      "bytes": 2610620,
+      "sha256": "eb1d77baeb3cf8d76931bbd1088dab640dded5934aaf4927ea7fda82d4806e5e"
+    },
+    {
+      "path": "Textures/Tracks/Wet_V_FX.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "FX",
+      "format": "linear data 8bit",
+      "bytes": 1612580,
+      "sha256": "0bbc484de4624d87bfc50d8f1c35b740adb58f3fe5f263f682bb06c769ee25f4"
+    },
+    {
+      "path": "Textures/Tracks/Wet_V_H.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "H",
+      "format": "linear data 16bit",
+      "bytes": 676125,
+      "sha256": "a5961972f4cdfbe4589ba48c0338152c17705de7b91b12c38df27376cec9a740"
+    },
+    {
+      "path": "Textures/Tracks/Wet_V_N.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "N",
+      "format": "linear data 8bit",
+      "bytes": 834100,
+      "sha256": "fbf866a46d993ed91ac33780e98b06aaeaf65fee68fe0a5affb7f275711753a6"
+    },
+    {
+      "path": "Textures/Tracks/Wet_V_ORM.png",
+      "width": 1024,
+      "height": 2048,
+      "kind": "ORM",
+      "format": "linear data 8bit",
+      "bytes": 887361,
+      "sha256": "a6656c8543c7bd70189a0eda930f16af19a43191115101245431a7de8f819350"
     },
     {
       "path": "Textures/Water/Lake_Breeze_BC.png",
